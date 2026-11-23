@@ -7,7 +7,7 @@
   <!-- Homepage -->
   <url>
     <loc>https://appmavenstudio.com/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -15,7 +15,7 @@
   <!-- Apps Listing -->
   <url>
     <loc>https://appmavenstudio.com/apps/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -276,7 +276,7 @@
   <!-- Blog Articles -->
   <url>
     <loc>https://appmavenstudio.com/blog/woodshop-board-foot-calculator-guide/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -433,7 +433,7 @@
   <url><loc>https://appmavenstudio.com/apps/stitchcount/privacy-policy.html</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://appmavenstudio.com/apps/hoopwise/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://appmavenstudio.com/apps/hoopwise/privacy-policy.html</loc><lastmod>2026-11-19</lastmod></url>
-  <url><loc>https://appmavenstudio.com/apps/woodshop/</loc><lastmod>2026-11-02</lastmod></url>
+  <url><loc>https://appmavenstudio.com/apps/woodshop/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://appmavenstudio.com/apps/woodshop/privacy-policy.html</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://appmavenstudio.com/apps/woodshop/terms-of-service.html</loc><lastmod>2026-09-24</lastmod></url>
   <url><loc>https://appmavenstudio.com/apps/mewside/</loc><lastmod>2026-10-13</lastmod></url>
@@ -479,25 +479,25 @@
   </url>
   <url>
     <loc>https://appmavenstudio.com/blog/how-to-calculate-board-feet/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://appmavenstudio.com/blog/nominal-vs-actual-lumber-sizes/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://appmavenstudio.com/blog/saw-kerf-cut-list-allowance/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://appmavenstudio.com/blog/how-to-make-a-woodworking-cut-list/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -513,19 +513,19 @@
   </url>
   <url>
     <loc>https://appmavenstudio.com/blog/plywood-grain-direction-cut-list/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://appmavenstudio.com/blog/understanding-quarter-lumber-thickness/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://appmavenstudio.com/blog/adding-feet-and-inch-fractions/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <loc>https://appmavenstudio.com/apps/chemlab/</loc>

@@ -384,6 +384,30 @@
   font-weight: var(--font-semibold);
 }
 
+.home-product-card--woodshop {
+  position: relative;
+}
+
+.home-product-card--woodshop .home-product-action::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+}
+
+.home-product-store {
+  position: relative;
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  margin-top: var(--space-2);
+  border-radius: 6px;
+}
+
+.home-product-card--woodshop a:focus-visible {
+  outline: 3px solid var(--color-blue-300);
+  outline-offset: 2px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .home-product-card {
     transition: none;
