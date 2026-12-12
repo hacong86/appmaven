@@ -19,21 +19,21 @@
     <!-- SEO Meta Tags -->
     <title>Hoopwise: Embroidery Viewer for PES, DST, JEF Files</title>
     <meta name="description"
-        content="Open machine embroidery files on iPhone and iPad. See the design, match thread brands, convert PES, DST, JEF, EXP, VP3 and print a color worksheet.">
+        content="Open machine embroidery files on iPhone, iPad and Android. See the design, match thread brands, convert PES, DST, JEF, EXP, VP3 and print a color worksheet.">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://appmavenstudio.com/apps/hoopwise/">
     <meta property="og:title" content="Hoopwise: Embroidery Viewer">
     <meta property="og:description"
-        content="See your embroidery files before you stitch. Open, convert and print PES, DST, JEF, EXP, VP3 and more on iPhone and iPad.">
+        content="See your embroidery files before you stitch. Open, convert and print PES, DST, JEF, EXP, VP3 and more on iPhone, iPad and Android.">
     <meta property="og:image" content="https://appmavenstudio.com/assets/images/apps/hoopwise/s1-library.webp">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Hoopwise: Embroidery Viewer">
     <meta name="twitter:description"
-        content="See your embroidery files before you stitch. Open, convert and print embroidery files on iPhone and iPad.">
+        content="See your embroidery files before you stitch. Open, convert and print embroidery files on iPhone, iPad and Android.">
     <meta name="twitter:image" content="https://appmavenstudio.com/assets/images/apps/hoopwise/s1-library.webp">
 
     <link rel="canonical" href="https://appmavenstudio.com/apps/hoopwise/">
@@ -155,15 +155,49 @@
             font-size: 1rem;
         }
 
-        .release-status {
-            display: inline-block;
+        .store-badges {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: var(--space-4);
             margin-top: var(--space-4);
-            padding: var(--space-2) var(--space-4);
-            border: 1px solid var(--glass-border);
-            border-radius: var(--radius-md);
-            background: var(--glass-bg);
-            color: var(--color-text-primary);
-            font-size: 0.95rem;
+        }
+
+        .store-badge {
+            display: inline-flex;
+            align-items: center;
+            border-radius: 8px;
+        }
+
+        .store-badge img {
+            display: block;
+            max-width: none;
+        }
+
+        .store-badge-apple img {
+            width: auto;
+            height: 48px;
+        }
+
+        /* The official Google badge file has 12px of clear space on every side. */
+        .store-badge-google {
+            margin: -12px;
+        }
+
+        .store-badge-google img {
+            width: 186px;
+            height: auto;
+        }
+
+        .store-badge:focus-visible {
+            outline: 3px solid var(--color-blue-300);
+            outline-offset: 2px;
+        }
+
+        .store-badges-legal {
+            margin-top: var(--space-3);
+            font-size: 0.75rem;
+            color: var(--color-text-secondary);
         }
 
         .bento-card h2 {
@@ -390,7 +424,7 @@
   {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://appmavenstudio.com/"}, {"@type": "ListItem", "position": 2, "name": "Apps", "item": "https://appmavenstudio.com/apps/"}, {"@type": "ListItem", "position": 3, "name": "Hoopwise", "item": "https://appmavenstudio.com/apps/hoopwise/"}]}
   </script>
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Hoopwise: Embroidery Viewer", "operatingSystem": "iOS, iPadOS", "applicationCategory": "DesignApplication", "description": "Open, view, convert and print machine embroidery files (PES, DST, JEF, EXP, VP3 and more) on iPhone and iPad.", "image": "https://appmavenstudio.com/assets/images/apps/hoopwise/icon.webp", "url": "https://appmavenstudio.com/apps/hoopwise/", "author": {"@type": "Organization", "name": "AppMaven Studio", "url": "https://appmavenstudio.com/"}}
+  {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Hoopwise: Embroidery Viewer", "operatingSystem": "iOS, iPadOS, Android", "applicationCategory": "DesignApplication", "description": "Open, view, convert and print machine embroidery files (PES, DST, JEF, EXP, VP3 and more) on iPhone, iPad and Android.", "image": "https://appmavenstudio.com/assets/images/apps/hoopwise/icon.webp", "url": "https://appmavenstudio.com/apps/hoopwise/", "sameAs": ["https://apps.apple.com/us/app/hoopwise-embroidery-viewer/id6836637997", "https://play.google.com/store/apps/details?id=com.appmaven.hoopwise"], "author": {"@type": "Organization", "name": "AppMaven Studio", "url": "https://appmavenstudio.com/"}}
   </script>
 </head>
 
@@ -435,9 +469,13 @@
                 <img src="/assets/images/apps/hoopwise/icon.webp" alt="Hoopwise app icon: a needle with a red thread" class="app-icon-large" width="512" height="512">
                 <div>
                     <h1>Hoopwise: Embroidery Viewer</h1>
-                    <p class="app-tagline">See your embroidery files before you stitch. Open PES, DST, JEF, EXP, VP3 and more on iPhone and iPad, convert them for your machine and print a color worksheet.</p>
-                    <p class="app-meta">Graphics &amp; Design &middot; iPhone and iPad &middot; English</p>
-                    <p class="release-status">Coming soon to the App Store</p>
+                    <p class="app-tagline">See your embroidery files before you stitch. Open PES, DST, JEF, EXP, VP3 and more on iPhone, iPad and Android, convert them for your machine and print a color worksheet.</p>
+                    <p class="app-meta">Graphics &amp; Design &middot; iPhone, iPad, Android phones and tablets &middot; English</p>
+                    <div class="store-badges">
+                        <a class="store-badge store-badge-apple" href="https://apps.apple.com/us/app/hoopwise-embroidery-viewer/id6836637997" target="_blank" rel="noopener noreferrer" aria-label="Download Hoopwise on the App Store"><img src="/assets/images/app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a>
+                        <a class="store-badge store-badge-google" href="https://play.google.com/store/apps/details?id=com.appmaven.hoopwise" target="_blank" rel="noopener noreferrer" aria-label="Get Hoopwise on Google Play"><img src="/assets/images/google-play-badge.webp" width="646" height="250" alt="Get it on Google Play"></a>
+                    </div>
+                    <p class="store-badges-legal">App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</p>
                 </div>
             </div>
 
@@ -605,14 +643,14 @@
                 <details>
                     <summary class="faq-summary">Are my files uploaded anywhere?</summary>
                     <div class="faq-text">
-                        No. Your designs stay on your iPhone or iPad. There is no account. Details are in the <a href="/apps/hoopwise/privacy-policy.html">Privacy Policy</a>.
+                        No. Your designs stay on your phone or tablet. There is no account. Details are in the <a href="/apps/hoopwise/privacy-policy.html">Privacy Policy</a>.
                     </div>
                 </details>
 
                 <details>
                     <summary class="faq-summary">How do I get the file onto my machine?</summary>
                     <div class="faq-text">
-                        Tap Export, choose your machine's format, tap Save to&hellip; and pick your USB drive (iPhone and iPad need a USB-C or Lightning adapter). Then plug the drive into your machine. Hoopwise does not send files to machines over Wi-Fi.
+                        Tap Export, choose your machine's format, tap Save to&hellip; and pick your USB drive (most phones and tablets need a USB-C or Lightning adapter). Then plug the drive into your machine. Hoopwise does not send files to machines over Wi-Fi.
                     </div>
                 </details>
             </div>
