@@ -143,17 +143,17 @@
 
         <!-- Effective Date -->
         <div class="effective-date">
-          <strong>Last Updated:</strong> September 29, 2026
+          <strong>Last Updated:</strong> December 17, 2026
         </div>
 
         <!-- Privacy Policy Content -->
         <div class="glass-card" style="padding: var(--space-8);">
 
           <p>
-            This Privacy Policy describes how <strong>AppMaven Studio</strong> ("we," "us," or "our") collects, uses, stores, and shares information when you use <strong>Smart Scanner</strong> (the "App"), package name <code>com.appmaven.smartscanner</code>, a mobile application for scanning documents, creating PDFs and images, recognizing and searching text (OCR), translating recognized text, scanning QR codes and barcodes, adding signatures and watermarks, and sharing, printing or backing up files.
+            This Privacy Policy describes how <strong>AppMaven Studio</strong> ("we," "us," or "our") collects, uses, stores, and shares information when you use <strong>Smart Scanner</strong> (the "App"), package name <code>com.appmaven.smartscanner</code>, a mobile application for scanning documents, creating PDFs and images, recognizing and searching text (OCR), exporting recognized text to Word (.docx) or plain text (.txt) files, translating recognized text, reading business cards, scanning QR codes and barcodes, adding signatures and watermarks, and sharing, printing or backing up files.
           </p>
           <p>
-            If you use the App, you agree to the practices described in this Privacy Policy.
+            This Privacy Policy explains our practices; where the law requires your consent for a specific use of data, we ask for it separately in the App.
           </p>
 
           <div class="highlight-box">
@@ -170,9 +170,10 @@
             <li>Your scanned documents, PDFs, recognized text, translations, annotations and signatures are processed and stored locally on your device.</li>
             <li>We do <strong>not</strong> upload the contents of your documents to our own servers. We do not operate servers that receive your documents.</li>
             <li>The free version of the App shows ads provided by Google AdMob, which may collect limited technical and advertising-related information. Smart Scanner Pro removes ads.</li>
-            <li>If the App crashes, anonymous crash reports are sent to Google Firebase Crashlytics so we can fix problems. You can turn this off in Settings. Crash reports never include your documents.</li>
+            <li>If the App crashes, a crash report (technical details such as the error, device model, Android version, app version and an installation identifier) is sent to Google Firebase Crashlytics so we can fix problems. Crash reporting is on by default and you can turn it off in Settings. We do not attach your documents or recognized text to crash reports.</li>
+            <li>Google SDKs included in the App, including the Google Mobile Ads (AdMob) SDK, may also collect diagnostic information such as crash logs for their own purposes, as described in section 3.3.</li>
             <li>Purchases are processed by Google Play Billing.</li>
-            <li>Files you share, save, print or back up go only to the app, service or location you choose.</li>
+            <li>Files you share, save, print or back up go only to the app, service or location you choose. Android's own backup may also copy app data to your Google account (see section 10).</li>
           </ul>
 
           <h2>3. Information We Collect</h2>
@@ -183,6 +184,8 @@
             <li>Generated PDF and image files</li>
             <li>Text recognized in your documents (OCR) and a local search index built from it</li>
             <li>Translations you create</li>
+            <li>Word (.docx) and text (.txt) files you export from recognized text</li>
+            <li>Contact details read from business cards you scan (for example name, phone number, email address, company and address)</li>
             <li>Annotation data, including watermark text and handwritten signatures</li>
             <li>Folder names, file names, page counts, timestamps and other document metadata</li>
             <li>App settings, such as language, theme, export preferences, app lock setting, consent choices and Pro status</li>
@@ -195,10 +198,10 @@
           <h3>3.3 Information Collected by Third-Party Services</h3>
           <p>The App uses the following services from Google, which may collect certain information directly from your device through their SDKs:</p>
           <ul>
-            <li><strong>Google AdMob</strong> (advertising, free version) and <strong>Google User Messaging Platform (UMP)</strong> (consent management): may collect device identifiers including the advertising ID, approximate location derived from the IP address, app interactions, and diagnostic information, to show and measure ads and to prevent fraud.</li>
-            <li><strong>Google Firebase Crashlytics</strong> (crash reporting): when the App crashes or a serious error occurs, it may collect crash logs and stack traces, device model, operating system version, app version, and a Firebase installation identifier. Crash reports do not include your documents or their text. You can turn crash reporting off in <strong>Settings › Send crash reports</strong>.</li>
+            <li><strong>Google AdMob</strong> (advertising, free version) and <strong>Google User Messaging Platform (UMP)</strong> (consent management): may collect device identifiers including the advertising ID, approximate location derived from the IP address, app interactions, and diagnostic information (including crash logs and performance data of the SDK), which Google may use for advertising, analytics and fraud prevention. The UMP SDK checks your consent status with Google each time the App starts, for all users including Smart Scanner Pro users, so that privacy choices can be offered where required; Pro users are not shown ads.</li>
+            <li><strong>Google Firebase Crashlytics</strong> (crash reporting): when the App crashes or an error is caught (including errors that do not close the App), it may collect crash logs, error messages and stack traces, device model, operating system version, app version, and a Firebase installation identifier. We do not attach your documents or recognized text to crash reports, although an error message may occasionally contain technical details such as a file name. Crashlytics uses Firebase Installations and Firebase Sessions, which collect an installation identifier and session information (such as when the App comes to the foreground) together with device metadata, to group and count reports. Crash reporting is on by default; you can turn it off in <strong>Settings › Send crash reports</strong>, and the change fully applies the next time you open the App. This switch controls Firebase Crashlytics only; other Google SDKs listed here may still collect diagnostic information such as crash logs.</li>
             <li><strong>Google Play Billing</strong> (purchases): processes the Smart Scanner Pro purchase and tells the App whether you own it.</li>
-            <li><strong>Google Play services / Google ML Kit</strong> (on-device features): document scanning, text recognition and the QR/barcode scanner run on your device through Google Play services, which may download the required models. When you translate text, a language pack is downloaded from Google once; the translation itself happens on your device. For the QR/barcode scanner, the camera is operated by Google Play services and the App receives only the decoded content.</li>
+            <li><strong>Google Play services / Google ML Kit</strong> (on-device features): document scanning, text recognition and the QR/barcode scanner run on your device through Google Play services, which may download the required models. When you translate text, a language pack is downloaded from Google once; the translation itself happens on your device. For the QR/barcode scanner, the camera is operated by Google Play services and the App receives only the decoded content. Google Play services and ML Kit may send Google diagnostic and usage information about these features (such as device and app details, installation identifiers, performance and error metrics, the language pair used for translation and scanner settings such as auto-zoom); this does not include your document images or recognized text.</li>
             <li><strong>Google Play In-App Review</strong>: if you are asked to rate the App, the rating dialog is provided by Google Play; we do not receive your review through the App.</li>
           </ul>
           <p>These providers handle information according to their own privacy policies, including <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.</p>
@@ -210,6 +213,8 @@
             <li>create PDF and image files, including password-protected PDFs;</li>
             <li>recognize text on your device and let you search inside your documents;</li>
             <li>translate recognized text on your device;</li>
+            <li>export recognized text as Word (.docx) or text (.txt) files;</li>
+            <li>read business cards on your device and, when you choose, open your contacts app with the details filled in;</li>
             <li>scan QR codes and barcodes;</li>
             <li>add and render annotations, including watermarks and signatures;</li>
             <li>let you rename, organize into folders, merge, delete, share, save, print and back up documents;</li>
@@ -223,13 +228,14 @@
           <h2>5. Document Processing, Text Recognition and Local Storage</h2>
           <p>Smart Scanner is designed so that the document workflow happens locally on your device, including scanning, image processing, text recognition, search, translation, PDF creation and password protection, and annotation rendering.</p>
           <p>Your document contents are not uploaded to AppMaven Studio servers as part of these features.</p>
+          <p><strong>Business cards:</strong> when you scan a business card, the App reads the contact details on your device. If you tap "Add to contacts", the App opens your device's contacts app with those details filled in; the contact is saved only if you save it there, and that app's privacy practices (including any account sync it uses) apply. The App does not request the contacts permission and does not read your existing contacts.</p>
           <p>If you choose to share a document, export a file to another app, save it to a folder or cloud drive, print it, or save a backup file, that action is controlled by the destination app, service or location you choose, and its privacy practices apply.</p>
 
           <h2>6. Advertising</h2>
           <p>The free version of the App may display app open ads, interstitial ads and native ads. Smart Scanner Pro removes all ads.</p>
           <ul>
             <li>The App uses Google AdMob.</li>
-            <li>Where required by law (for example in the European Economic Area, the United Kingdom and Switzerland), the App asks for your consent through Google's consent form and provides a "Privacy choices" option in Settings to change it.</li>
+            <li>Where required by law (for example in the European Economic Area, the United Kingdom and Switzerland), the App uses Google's User Messaging Platform to ask for your consent when Google's consent tool indicates that a consent form is required, and shows a "Privacy choices" option in Settings so you can change your choice. This option stays available to Smart Scanner Pro users where required.</li>
             <li>Google and its partners may process advertising-related data such as the advertising identifier, device information and consent status.</li>
           </ul>
           <p>We do not control how Google or its advertising partners process information collected through their services.</p>
@@ -256,6 +262,8 @@
           <ul>
             <li>with the Google services listed in section 3.3, as described there;</li>
             <li>when you intentionally share, export, print or back up files using another app, service or location;</li>
+            <li>when you choose "Add to contacts" for a business card, with your device's contacts app;</li>
+            <li>through Android's own backup to your Google account, if you have it turned on (see section 10);</li>
             <li>when required by law, regulation, legal process or governmental request;</li>
             <li>to protect rights, safety and security, or to prevent fraud or abuse.</li>
           </ul>
@@ -266,28 +274,35 @@
             <li>Backup files you create remain wherever you saved them until you delete them.</li>
             <li>Local preferences remain until you clear app data or uninstall the App.</li>
             <li>Crash reports are retained by Firebase Crashlytics for a limited period (currently 90 days).</li>
+            <li>Data collected directly by Google SDKs (for example AdMob, Firebase and ML Kit) is retained by Google according to Google's own retention policies.</li>
             <li>Pro purchases can be restored through Google Play according to your Google account's purchase history.</li>
           </ul>
+          <p><strong>Android backup:</strong> if backup is turned on for your Google account, Android may automatically back up the App's data (such as documents, settings and the saved Pro status) to your Google account, within Android's backup size limit, and restore it when you reinstall the App or set up a new device. This backup is stored and managed by Google under your account; we cannot access it. You can turn it off in your device's backup settings.</p>
 
           <h2>11. Data Security</h2>
-          <p>Document processing stays on your device. You can protect the App with App lock and protect exported PDFs with a password (AES-256). No app, device, storage system or transmission method is completely secure. Please protect access to your device, keep your PDF passwords safe (they cannot be recovered), and choose carefully where you share or store files.</p>
+          <p>Document processing stays on your device. You can protect the App with App lock and protect exported PDFs with a password (AES-256). Word (.docx), text (.txt) and backup (.zip) files are not encrypted by the App, so store and share them with care. No app, device, storage system or transmission method is completely secure. Please protect access to your device, keep your PDF passwords safe (they cannot be recovered), and choose carefully where you share or store files.</p>
 
           <h2>12. Children's Privacy</h2>
           <p>The App is not directed to children under 13, and we do not knowingly collect personal information from children. If you believe that a child has provided us with personal information, please contact us and we will review the request.</p>
 
           <h2>13. International Data Transfers</h2>
-          <p>Google services used by the App may process data in countries other than your own. These transfers are governed by Google's privacy practices and legal mechanisms.</p>
+          <p>Google services used by the App may process data in countries other than your own, including the United States. For data from the EEA, the UK and Switzerland, Google relies on legal safeguards such as the European Commission's Standard Contractual Clauses and the EU-U.S. Data Privacy Framework; you can learn more and see how to obtain information about these safeguards in <a href="https://policies.google.com/privacy/frameworks" target="_blank" rel="noopener noreferrer">Google's privacy frameworks</a>.</p>
 
           <h2>14. Your Choices and Controls</h2>
           <p>You can:</p>
           <ul>
-            <li>turn crash reporting on or off in Settings;</li>
+            <li>turn Firebase Crashlytics crash reporting on or off in Settings (on by default; applies from the next time you open the App);</li>
             <li>manage advertising consent through "Privacy choices" in Settings (where required) and reset your advertising ID in Android settings;</li>
             <li>turn App lock on or off;</li>
             <li>delete documents, folders and backup files;</li>
             <li>uninstall the App;</li>
             <li>restore your Pro purchase through Google Play.</li>
           </ul>
+          <h3>14.1 Your Rights (EEA, UK, Switzerland and similar laws)</h3>
+          <p>Depending on where you live, you may have the right to access, correct, delete or receive a copy of your personal data, to restrict or object to its processing, and to withdraw consent at any time (without affecting processing before the withdrawal). You may also lodge a complaint with your local data protection authority.</p>
+          <p>Legal bases we rely on: your <strong>consent</strong> where the law requires it for storing or accessing information on your device for advertising (personalized or non-personalized) and for ad measurement; our <strong>legitimate interests</strong> in keeping the App stable and secure (crash reporting, fraud prevention); and <strong>performance of a contract</strong> to provide and restore Smart Scanner Pro.</p>
+          <p><strong>Right to object:</strong> where we rely on legitimate interests, you can object at any time. For crash reporting, the simplest way is to turn off "Send crash reports" in Settings; you can also contact us.</p>
+          <p>Because your documents stay on your device, you can view, export or delete them directly in the App. For data processed by Google services, you can use Google's own controls (for example, resetting your advertising ID or managing your Google account). To exercise any right, contact us using the details below.</p>
 
           <h2>15. Changes to This Privacy Policy</h2>
           <p>We may update this Privacy Policy to reflect changes in the App, legal requirements or our practices. When we do, we will update the "Last updated" date at the top of this page.</p>
