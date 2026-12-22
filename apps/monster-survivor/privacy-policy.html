@@ -259,11 +259,11 @@
             </div>
             <div class="meta-item">
               <span class="meta-label">Effective date</span>
-              <strong>December 22, 2026</strong>
+              <strong>December 23, 2026</strong>
             </div>
             <div class="meta-item">
               <span class="meta-label">Last updated</span>
-              <strong>December 22, 2026</strong>
+              <strong>December 23, 2026</strong>
             </div>
             <div class="meta-item">
               <span class="meta-label">Contact email</span>
@@ -318,14 +318,14 @@
               <tbody>
                 <tr>
                   <td>Device or other identifiers</td>
-                  <td>Advertising ID (GAID), Firebase app instance ID</td>
+                  <td>Advertising ID (GAID), Firebase app instance ID, identifiers created by Unity In-App Purchasing</td>
                   <td>Yes</td>
                   <td>Yes (Google AdMob, Firebase)</td>
-                  <td>Ads, analytics, ad measurement</td>
+                  <td>Ads, analytics, ad measurement, running the in-app purchase service</td>
                 </tr>
                 <tr>
                   <td>App activity / usage</td>
-                  <td>Levels played, buttons pressed, in-game economy, ad views</td>
+                  <td>Runs played, choices made, Gold and Gem balances, heroes, pets and upgrades used, ad views</td>
                   <td>Yes</td>
                   <td>Yes (Google AdMob, Firebase)</td>
                   <td>Analytics, game balancing, ad measurement</td>
@@ -336,6 +336,13 @@
                   <td>Yes (via SDKs)</td>
                   <td>Yes (Google)</td>
                   <td>Ads delivery, analytics, crash prevention</td>
+                </tr>
+                <tr>
+                  <td>Crash and performance data</td>
+                  <td>Crash logs, diagnostics and performance data</td>
+                  <td>Yes (via SDKs)</td>
+                  <td>Yes (Google, diagnostics only)</td>
+                  <td>Keep ads and purchases working, analytics</td>
                 </tr>
                 <tr>
                   <td>Purchase activity</td>
@@ -349,12 +356,12 @@
                   <td>Country or region inferred from IP address</td>
                   <td>Yes (via SDKs)</td>
                   <td>Yes (Google)</td>
-                  <td>Ads and analytics, no GPS/precise location</td>
+                  <td>Ads, analytics, running the in-app purchase service, no GPS/precise location</td>
                 </tr>
                 <tr>
-                  <td>Game progress (on device)</td>
-                  <td>Currencies, unlocked heroes/pets/maps, upgrades</td>
-                  <td>Stored locally only</td>
+                  <td>Save file (on device)</td>
+                  <td>The complete save file with your progress</td>
+                  <td>The file is stored on your device only</td>
                   <td>No</td>
                   <td>Save your progress</td>
                 </tr>
@@ -400,6 +407,14 @@
               <strong>Attribution / install source:</strong> via the Google Play Install Referrer, used to understand
               where installs come from.
             </li>
+            <li>
+              <strong>Progress details in gameplay events:</strong> gameplay events can include your Gold and Gem
+              balance, account level, and which hero, pet or upgrade was involved.
+            </li>
+            <li>
+              <strong>Crash, diagnostic and performance data:</strong> collected by the advertising SDK and by Unity
+              In-App Purchasing to keep their services working.
+            </li>
           </ul>
 
           <h3>3.2 Information related to in-app purchases</h3>
@@ -409,16 +424,19 @@
             the product identifier and whether it succeeded, so we can deliver the item. Purchase events, including
             product identifier and price paid as reported by the store, are
             logged to <strong>Google Analytics for Firebase</strong> for revenue analytics. We do not share purchase
-            data with advertising partners. We do <strong>not</strong> receive or store your payment card or billing
+            data with advertising partners. The purchase service we use, <strong>Unity In-App Purchasing</strong>, also
+            collects device and user identifiers it creates, purchase history, approximate location, crash logs and
+            diagnostics in order to run and improve that service. We do <strong>not</strong> receive or store your payment card or billing
             details.
           </p>
 
-          <h3>3.3 Information stored only on your device</h3>
+          <h3>3.3 The save file on your device</h3>
           <p>
             Your game progress, including in-game currencies, unlocked heroes, pets and maps, permanent upgrades, quests
             and daily-login progress, and the "Remove Ads" flag, is saved as a local file in the Game's private storage
-            on your device. This data stays on your device, is not uploaded to us, and is deleted when you uninstall the
-            Game or clear its data.
+            on your device. The save file stays on your device, is not uploaded to us, and is deleted when you uninstall
+            the Game or clear its data. Some of the same details, such as your Gold and Gem balance, are also sent in the
+            analytics events described in Section 3.1 when analytics is enabled.
           </p>
           <p>
             If your device has Google Auto Backup enabled, this local file may be backed up to your own Google account
@@ -431,7 +449,7 @@
             <li>Display advertising, including rewarded ads you choose to watch, and measure ad performance and prevent ad fraud;</li>
             <li>Understand how players use the Game and improve gameplay, balance and stability;</li>
             <li>Process and deliver your in-app purchases and restore non-consumable purchases such as "Remove Ads";</li>
-            <li>Diagnose crashes and technical problems. Crash logs are stored locally on your device and are not automatically uploaded to us;</li>
+            <li>Diagnose crashes and technical problems. The Game's own crash log is stored locally on your device and is not uploaded. Unity In-App Purchasing may send crash and diagnostic data to Unity;</li>
             <li>Comply with legal obligations and enforce our terms.</li>
           </ul>
           <p>We do <strong>not</strong> sell your personal data for money.</p>
@@ -439,8 +457,8 @@
           <h2>5. Legal Bases for Processing (EEA / UK / Switzerland)</h2>
           <p>Where the GDPR or UK GDPR applies, we rely on the following legal bases:</p>
           <ul>
-            <li><strong>Consent</strong> for personalized advertising and the use of your Advertising ID for that purpose. You can withdraw consent at any time.</li>
-            <li><strong>Legitimate interests</strong> for analytics, non-personalized advertising, fraud prevention, and improving and securing the Game.</li>
+            <li><strong>Consent</strong> for personalized advertising, the use of your Advertising ID for that purpose, and gameplay analytics through Google Analytics for Firebase, which stays off unless you allow storing and accessing information on your device in the consent form. You can withdraw consent at any time.</li>
+            <li><strong>Legitimate interests</strong> for non-personalized advertising, diagnostics, fraud prevention, and improving and securing the Game.</li>
             <li><strong>Performance of a contract</strong> to process and deliver the in-app purchases you request.</li>
             <li><strong>Legal obligation</strong> where we must process data to comply with the law.</li>
           </ul>
@@ -477,7 +495,7 @@
             </li>
             <li>
               <strong>Unity (Unity Technologies)</strong> and Unity Gaming Services are used to process in-app purchases
-              through Unity IAP.
+              through Unity IAP. They collect the data listed in Section 3.2.
               <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy
                 Policy</a>.
             </li>
@@ -599,7 +617,7 @@
 
           <p
             style="margin-top: var(--space-8); padding-top: var(--space-6); border-top: 1px solid rgba(134, 239, 172, 0.12); color: var(--color-text-tertiary);">
-            Effective date: December 22, 2026. Last updated: December 22, 2026. &copy; 2026 AppMaven. All rights reserved.
+            Effective date: December 23, 2026. Last updated: December 23, 2026. &copy; 2026 AppMaven. All rights reserved.
           </p>
         </div>
       </div>
