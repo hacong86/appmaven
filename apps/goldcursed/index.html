@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('consent', 'default', { ad_storage: 'denied', analytics_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', region: ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'GB', 'CH'] });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZBQGFRBN6K"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-ZBQGFRBN6K');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Goldcursed: Incremental Alchemy Game</title>
+  <meta name="description" content="Everything you touch turns to gold, even your apprentices. An incremental alchemy game for iPhone, iPad and Android with three rules, short runs and a hungry curse.">
+  <meta name="keywords" content="incremental game, idle alchemy, alchemy game, clicker game, idle game, incremental android, prestige game, strategy idle, golden touch">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://appmavenstudio.com/apps/goldcursed/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://appmavenstudio.com/apps/goldcursed/">
+  <meta property="og:title" content="Goldcursed: Incremental Alchemy Game">
+  <meta property="og:description" content="Everything you touch turns to gold, even your apprentices. An incremental alchemy game for iPhone, iPad and Android with three rules, short runs and a hungry curse.">
+  <meta property="og:image" content="https://appmavenstudio.com/assets/images/apps/goldcursed/s1-turns-to-gold.webp">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Goldcursed: Incremental Alchemy Game">
+  <meta name="twitter:description" content="Everything you touch turns to gold, even your apprentices. An incremental alchemy game for iPhone, iPad and Android with three rules, short runs and a hungry curse.">
+  <meta name="twitter:image" content="https://appmavenstudio.com/assets/images/apps/goldcursed/s1-turns-to-gold.webp">
+
+  <link rel="icon" type="image/png" href="/assets/images/logo/appmaven_logo-96.png">
+  <link rel="stylesheet" href="/assets/css/variables.css">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+
+  <style>
+    /* Skip link: off-screen until keyboard focus, so it never covers the header. */
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 2000;
+      padding: var(--space-3) var(--space-4);
+      background: var(--color-accent);
+      color: #fff;
+      border-radius: 0 0 var(--radius-md) 0;
+    }
+
+    .skip-link:focus {
+      left: 0;
+    }
+
+        /* Bento Grid Layout Specifics */
+        .bento-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: var(--space-8) var(--space-4);
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            grid-template-rows: auto auto auto;
+            gap: var(--space-6);
+        }
+
+        .bento-card {
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-xl);
+            padding: var(--space-8);
+            overflow: hidden;
+            position: relative;
+            background: rgba(17, 24, 39, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .bento-card:hover {
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        /* Grid Areas */
+        .area-header {
+            grid-column: span 12;
+            grid-row: span 1;
+            display: flex;
+            align-items: center;
+            gap: var(--space-8);
+        }
+
+        @media (min-width: 992px) {
+            .area-header {
+                grid-column: span 9;
+            }
+
+            .area-safety {
+                grid-column: span 3;
+                grid-row: span 1;
+            }
+
+            .area-overview {
+                grid-column: span 5;
+            }
+
+            .area-features {
+                grid-column: span 7;
+            }
+
+            .area-gallery {
+                grid-column: span 7;
+            }
+
+            .area-faq {
+                grid-column: span 5;
+            }
+        }
+
+        @media (max-width: 991px) {
+
+            .area-header,
+            .area-safety,
+            .area-overview,
+            .area-features,
+            .area-gallery,
+            .area-faq {
+                grid-column: span 12;
+            }
+        }
+
+        /* Header Content */
+        .app-icon-large {
+            width: 120px;
+            height: 120px;
+            border-radius: var(--radius-xl);
+            flex-shrink: 0;
+        }
+
+        /* Feature List */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+            gap: var(--space-6);
+        }
+
+        .feature-item {
+            display: flex;
+            gap: var(--space-3);
+        }
+
+        .feature-icon-box {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            flex-shrink: 0;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Screenshots */
+        .screenshot-scroll {
+            display: flex;
+            gap: var(--space-4);
+            overflow-x: auto;
+            padding-bottom: var(--space-4);
+            scrollbar-width: thin;
+            scrollbar-color: var(--color-accent) transparent;
+        }
+
+        .screenshot-img {
+            height: 400px;
+            width: auto;
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Sidebar Links */
+        .safety-link {
+            display: flex;
+            align-items: center;
+            gap: var(--space-3);
+            padding: var(--space-3);
+            border-radius: var(--radius-md);
+            color: var(--color-text-secondary);
+            transition: all 0.2s;
+        }
+
+        .safety-link:hover {
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+        }
+
+        /* FAQ */
+        .faq-summary {
+            padding: var(--space-4);
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: var(--radius-md);
+            margin-bottom: var(--space-3);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 500;
+            transition: background 0.2s;
+        }
+
+        .faq-summary:hover {
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        details[open] .faq-summary {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .faq-text {
+            padding: var(--space-4);
+            color: var(--color-text-secondary);
+        }
+
+        .bento-card h2 {
+            margin-bottom: var(--space-4);
+            font-size: 1.5rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding-bottom: var(--space-2);
+        }
+
+        /* Mobile header fix (2026-11-13): stack the icon above the text so the title is not squeezed or clipped */
+        @media (max-width: 640px) {
+            .bento-card { padding: var(--space-6) var(--space-4); }
+            .area-header { flex-direction: column; align-items: flex-start; gap: var(--space-4); }
+            .area-header > div { min-width: 0; width: 100%; }
+            .area-header .app-icon-large { width: 88px; height: 88px; }
+            .area-header h1 + p { font-size: 1.0625rem; }
+        }
+        .bento-card { min-width: 0; }
+        .screenshot-img { flex: none; max-width: none; }
+        .bento-card h1 {
+            font-size: clamp(2rem, 4vw, 2.5rem);
+            line-height: 1.2;
+            color: var(--color-text-primary);
+            margin-bottom: var(--space-2);
+            overflow-wrap: anywhere;
+        }
+        .area-header h1 + p { font-size: 1.25rem; color: var(--color-text-secondary); max-width: 620px; }
+        .release-note {
+            display: inline-block;
+            margin-top: var(--space-5);
+            padding: var(--space-2) var(--space-4);
+            border: 1px solid var(--glass-border-bright);
+            border-radius: var(--radius-md);
+            color: var(--color-text-primary);
+            font-weight: 600;
+        }
+        .area-overview p, .long-text p { color: var(--color-text-secondary); line-height: 1.7; margin-bottom: var(--space-4); }
+        .area-safety h2 { font-size: 1.1rem; }
+        .feature-item h3 { font-size: 1rem; color: var(--color-text-primary); margin-bottom: 2px; }
+        .feature-item p { font-size: 0.95rem; color: var(--color-text-secondary); line-height: 1.55; }
+        .safety-link { min-height: 44px; }
+        .faq-summary { min-height: 48px; }
+        .long-text { grid-column: 1 / -1; }
+        .long-text h3 { font-size: 1.1rem; margin: var(--space-6) 0 var(--space-2); color: var(--color-text-primary); }
+        .long-text a, .faq-text a { color: var(--color-blue-300); }
+        .long-text a:hover, .faq-text a:hover { color: var(--color-blue-400); }
+        @media (prefers-reduced-motion: reduce) { .bento-card, .safety-link { transition: none; } }
+  </style>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://appmavenstudio.com/apps/goldcursed/#webpage", "url": "https://appmavenstudio.com/apps/goldcursed/", "name": "Goldcursed", "description": "An incremental game about a workshop, six apprentices and a curse that turns everything to gold.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "name": "AppMaven Studio", "url": "https://appmavenstudio.com/"}}, {"@type": "MobileApplication", "@id": "https://appmavenstudio.com/apps/goldcursed/#app", "name": "Goldcursed", "applicationCategory": "GameApplication", "operatingSystem": "iOS, Android", "genre": ["Incremental", "Simulation", "Strategy"], "image": "https://appmavenstudio.com/assets/images/apps/goldcursed/s1-turns-to-gold.webp", "screenshot": ["https://appmavenstudio.com/assets/images/apps/goldcursed/p1-gold.webp", "https://appmavenstudio.com/assets/images/apps/goldcursed/p2-rules.webp", "https://appmavenstudio.com/assets/images/apps/goldcursed/p3-apprentices.webp", "https://appmavenstudio.com/assets/images/apps/goldcursed/p4-visitor.webp", "https://appmavenstudio.com/assets/images/apps/goldcursed/p5-commissions.webp", "https://appmavenstudio.com/assets/images/apps/goldcursed/s1-turns-to-gold.webp", "https://appmavenstudio.com/assets/images/apps/goldcursed/s2-three-rules.webp"], "privacyPolicy": "https://appmavenstudio.com/apps/goldcursed/privacy-policy.html", "termsOfService": "https://appmavenstudio.com/apps/goldcursed/terms-of-service.html", "publisher": {"@type": "Organization", "name": "AppMaven Studio", "url": "https://appmavenstudio.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://appmavenstudio.com/"}, {"@type": "ListItem", "position": 2, "name": "Apps", "item": "https://appmavenstudio.com/apps/"}, {"@type": "ListItem", "position": 3, "name": "Goldcursed", "item": "https://appmavenstudio.com/apps/goldcursed/"}]}, {"@type": "FAQPage", "@id": "https://appmavenstudio.com/apps/goldcursed/#faq", "mainEntity": [{"@type": "Question", "name": "Is the game free?", "acceptedAnswer": {"@type": "Answer", "text": "Chapter I is free: three commissions, six rules and some of the drawers of the cabinet. One payment buys everything else, for good. The later chapters then open with the stars you earn. There is no subscription."}}, {"@type": "Question", "name": "Does it have ads?", "acceptedAnswer": {"@type": "Answer", "text": "No. There are no ads and no random boxes to buy."}}, {"@type": "Question", "name": "Do I need an internet connection?", "acceptedAnswer": {"@type": "Answer", "text": "Not for playing. You need one to buy the full game or to restore your purchase."}}, {"@type": "Question", "name": "How long is one run?", "acceptedAnswer": {"@type": "Answer", "text": "Usually between 5 and 15 minutes. You decide when to walk out, or the curse decides for you."}}, {"@type": "Question", "name": "Can I move my progress to a new phone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, between devices of the same kind. On iPhone and iPad, your progress comes along with an iCloud or computer backup, or when you set up the new device from the old one. On Android it comes along with the backup of your Google account, if you have it turned on. Then choose Restore purchase if you own the full game. Progress and purchases do not move between iPhone and Android, and we keep no copy ourselves."}}, {"@type": "Question", "name": "Which languages does it speak?", "acceptedAnswer": {"@type": "Answer", "text": "English, Japanese, Korean, German, French, Spanish and Brazilian Portuguese."}}]}]}
+  </script>
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- site:header -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="navbar-container">
+      <a href="/" class="navbar-logo" aria-label="AppMaven Studio Home">
+        <img src="/assets/images/logo/appmaven_logo-96.webp" alt="AppMaven Studio logo" width="32" height="32"
+          style="height: 32px; width: 32px; border-radius: 8px;">
+        <span>AppMaven Studio</span>
+      </a>
+
+      <button class="navbar-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="navbar-menu" role="menubar">
+        <li role="none"><a href="/" role="menuitem">Home</a></li>
+        <li role="none"><a href="/apps/" role="menuitem" class="active">Apps</a></li>
+        <li role="none"><a href="/blog/" role="menuitem">Blog</a></li>
+        <li role="none"><a href="/about/" role="menuitem">About</a></li>
+        <li role="none"><a href="/support/" role="menuitem">Support</a></li>
+      </ul>
+    </div>
+  </nav>
+  <!-- /site:header -->
+
+  <div class="cosmic-background"></div>
+
+  <main id="main-content" style="padding-top: calc(var(--header-height) + var(--space-4)); padding-bottom: var(--space-12);">
+    <div class="bento-container">
+
+      <div class="bento-card area-header">
+        <img src="/assets/images/apps/goldcursed/icon.webp" alt="Goldcursed icon" class="app-icon-large" width="120" height="120">
+        <div>
+          <h1>Goldcursed</h1>
+          <p>An incremental game about a workshop, six apprentices and a curse. Everything you touch turns to gold. You choose what you can lose.</p>
+          <span class="release-note">In preparation for the App Store and Google Play</span>
+        </div>
+      </div>
+
+      <div class="bento-card area-safety">
+        <h2>Privacy and support</h2>
+        <a href="/apps/goldcursed/privacy-policy.html" class="safety-link"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /></svg> Privacy Policy</a>
+        <a href="/apps/goldcursed/terms-of-service.html" class="safety-link"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6v20h12V6zM14 2v4h4M9 13h6M9 17h6" /></svg> Terms of Service</a>
+        <a href="/support/" class="safety-link"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v12H9l-5 4z" /></svg> Support</a>
+      </div>
+
+      <div class="bento-card area-overview">
+        <h2>The golden touch, and what it costs</h2>
+        <p>Stone goes into the crucible and gold comes out. The richer you get, the more the curse wants: your coal, your tools, your apprentices, and in the end you.</p>
+        <p>You cannot stop it. You can write three rules on the wall, and your apprentices follow them. Protect the tools and the hunger moves to the people. Shield the people and it moves to you.</p>
+        <p>Walk out while you still can and keep your gold, or stay a little longer.</p>
+      </div>
+
+      <div class="bento-card area-features">
+        <h2>What is inside</h2>
+        <div class="feature-grid">
+          <div class="feature-item">
+            <div class="feature-icon-box"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" /></svg></div>
+            <div>
+              <h3>Three rules</h3>
+              <p>Ten rules to find, and only three places on the wall.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon-box"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h7" /></svg></div>
+            <div>
+              <h3>Nine commissions</h3>
+              <p>Three chapters. Each job has one strange condition.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon-box"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4" /></svg></div>
+            <div>
+              <h3>Today's work</h3>
+              <p>A new challenge every day, with a score set by the cat.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon-box"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM4 12h16M11 8h2M11 16h2" /></svg></div>
+            <div>
+              <h3>The master's cabinet</h3>
+              <p>Sixteen drawers of lasting upgrades. Take the stars back and choose again.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon-box"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4h12v17M3 21h18M14 12h1" /></svg></div>
+            <div>
+              <h3>Visitors</h3>
+              <p>They knock at the worst moment, and always leave you a choice.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon-box"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h13v14H3zM18 9h3v10h-3" /></svg></div>
+            <div>
+              <h3>Phone and tablet</h3>
+              <p>A layout of its own for each, in portrait and landscape.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bento-card area-gallery">
+        <h2>Pictures from the game</h2>
+        <div class="screenshot-scroll" tabindex="0" role="region" aria-label="Pictures from the game">
+          <img src="/assets/images/apps/goldcursed/p1-gold.webp" alt="The workshop on a phone, with several apprentices already turned into golden statues" class="screenshot-img" width="1080" height="2340" loading="lazy">
+          <img src="/assets/images/apps/goldcursed/p2-rules.webp" alt="Choosing three rules from the list on a phone" class="screenshot-img" width="1080" height="2340" loading="lazy">
+          <img src="/assets/images/apps/goldcursed/p3-apprentices.webp" alt="Apprentices at work late in a run while the curse grows" class="screenshot-img" width="1080" height="2340" loading="lazy">
+          <img src="/assets/images/apps/goldcursed/p4-visitor.webp" alt="A visitor at the door asking for a decision" class="screenshot-img" width="1080" height="2340" loading="lazy">
+          <img src="/assets/images/apps/goldcursed/p5-commissions.webp" alt="The board with the commissions of each chapter" class="screenshot-img" width="1080" height="2340" loading="lazy">
+          <img src="/assets/images/apps/goldcursed/s1-turns-to-gold.webp" alt="The workshop on a tablet: gold pours from the furnace while the curse has reached the apprentices" class="screenshot-img" width="1920" height="1080" loading="lazy">
+          <img src="/assets/images/apps/goldcursed/s2-three-rules.webp" alt="The rule sheet on a tablet next to the workshop" class="screenshot-img" width="1920" height="1080" loading="lazy">
+        </div>
+      </div>
+
+      <div class="bento-card area-faq">
+        <h2>Questions</h2>
+        <details>
+          <summary class="faq-summary">Is the game free?</summary>
+          <div class="faq-text">Chapter I is free: three commissions, six rules and some of the drawers of the cabinet. One payment buys everything else, for good. The later chapters then open with the stars you earn. There is no subscription.</div>
+        </details>
+        <details>
+          <summary class="faq-summary">Does it have ads?</summary>
+          <div class="faq-text">No. There are no ads and no random boxes to buy.</div>
+        </details>
+        <details>
+          <summary class="faq-summary">Do I need an internet connection?</summary>
+          <div class="faq-text">Not for playing. You need one to buy the full game or to restore your purchase.</div>
+        </details>
+        <details>
+          <summary class="faq-summary">How long is one run?</summary>
+          <div class="faq-text">Usually between 5 and 15 minutes. You decide when to walk out, or the curse decides for you.</div>
+        </details>
+        <details>
+          <summary class="faq-summary">Can I move my progress to a new phone?</summary>
+          <div class="faq-text">Yes, between devices of the same kind. On iPhone and iPad, your progress comes along with an iCloud or computer backup, or when you set up the new device from the old one. On Android it comes along with the backup of your Google account, if you have it turned on. Then choose Restore purchase if you own the full game. Progress and purchases do not move between iPhone and Android, and we keep no copy ourselves.</div>
+        </details>
+        <details>
+          <summary class="faq-summary">Which languages does it speak?</summary>
+          <div class="faq-text">English, Japanese, Korean, German, French, Spanish and Brazilian Portuguese.</div>
+        </details>
+      </div>
+
+      <div class="bento-card long-text">
+        <h2>How a run works</h2>
+        <h3>Get rich</h3>
+        <p>Give your apprentices their jobs: digging stone, carrying it, keeping the fire. Mind the heat. A hot furnace is fast, and a furnace that is too hot cracks.</p>
+        <h3>Feed the curse something else</h3>
+        <p>Every curse level makes it hungrier. Plaster on the wall, stone in the bin, golden statues in the corner: all of it can take the hunger for a while. Which of them you can spare depends on the commission.</p>
+        <h3>Leave in time</h3>
+        <p>A run usually lasts between 5 and 15 minutes. If you walk out, you keep the gold. If you turn to gold yourself, you keep only part of it. The gold you keep earns stars for the cabinet and opens the next page of the story: what did the master do on the last night?</p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- site:footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-column">
+          <div style="display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-4);">
+            <img src="/assets/images/logo/appmaven_logo-96.webp" alt="AppMaven Studio logo" width="32" height="32"
+              style="height: 32px; width: 32px; border-radius: 8px;">
+            <span style="font-size: var(--text-xl); font-weight: var(--font-bold);">AppMaven Studio</span>
+          </div>
+          <p style="color: var(--color-text-secondary); margin-bottom: var(--space-4); line-height: 1.6;">
+            Focused mobile apps and casual games by an independent developer in Vietnam, each built around one clear job.
+          </p>
+        </div>
+        <div class="footer-column">
+          <h2>Quick Links</h2>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/apps/">Apps</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/support/">Support</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="/terms-of-service.html">Terms of Service</a></li>
+            <li><a href="/data-deletion/">Data Deletion</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="mailto:support@appmavenstudio.com">support@appmavenstudio.com</a></li>
+            <li><a href="mailto:hacong86@gmail.com">hacong86@gmail.com</a></li>
+            <li><a href="tel:+84972865336">+84 972 865 336</a></li>
+            <li><a href="https://github.com/hacong86" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 AppMaven Studio. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <!-- /site:footer -->
+
+  <script src="/assets/js/main.js"></script>
+</body>
+
+</html>
