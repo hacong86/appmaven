@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('consent', 'default', { ad_storage: 'denied', analytics_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', region: ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'GB', 'CH'] });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZBQGFRBN6K"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-ZBQGFRBN6K');
+  </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cross Stitch Pattern Maker App for iPhone and iPad</title>
+    <meta name="description" content="Turn a photo into a cross stitch pattern, or open the PDF charts you already own and mark every stitch. For iPhone and iPad.">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://appmavenstudio.com/apps/cross-stitch/">
+    <meta property="og:title" content="Cross Stitch Pattern Maker App">
+    <meta property="og:description" content="Turn a photo into a cross stitch pattern, or open the PDF charts you already own and mark every stitch. For iPhone and iPad.">
+    <meta property="og:image" content="https://appmavenstudio.com/assets/images/apps/cross-stitch/s1-photo-to-pattern.webp">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Cross Stitch Pattern Maker App">
+    <meta name="twitter:description" content="Turn a photo into a cross stitch pattern, or open the PDF charts you already own and mark every stitch. For iPhone and iPad.">
+    <meta name="twitter:image" content="https://appmavenstudio.com/assets/images/apps/cross-stitch/s1-photo-to-pattern.webp">
+
+    <link rel="canonical" href="https://appmavenstudio.com/apps/cross-stitch/">
+    <link rel="icon" type="image/png" href="/assets/images/logo/appmaven_logo-96.png">
+
+    <link rel="stylesheet" href="/assets/css/variables.css">
+    <link rel="stylesheet" href="/assets/css/main.css">
+    <link rel="stylesheet" href="/assets/css/components.css">
+
+    <style>
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+            top: 0;
+            z-index: 2000;
+            padding: var(--space-3) var(--space-4);
+            background: var(--color-accent);
+            color: #fff;
+            border-radius: 0 0 var(--radius-md) 0;
+        }
+
+        .skip-link:focus {
+            left: 0;
+        }
+
+        /* Bento Grid Layout (AppMaven Page Style v1) */
+        .bento-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: var(--space-8) var(--space-4);
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: var(--space-6);
+        }
+
+        @media (min-width: 768px) {
+            .bento-container {
+                padding: var(--space-8);
+            }
+        }
+
+        .bento-card {
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-xl);
+            padding: var(--space-8);
+            overflow: hidden;
+            position: relative;
+            min-width: 0;
+            background: rgba(17, 24, 39, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+        }
+
+        .bento-card:hover {
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .area-header {
+            grid-column: span 12;
+            display: flex;
+            align-items: center;
+            gap: var(--space-8);
+        }
+
+        .area-header > div {
+            min-width: 0;
+        }
+
+        @media (min-width: 992px) {
+            .area-header { grid-column: span 9; }
+            .area-safety { grid-column: span 3; }
+            .area-overview { grid-column: span 5; }
+            .area-features { grid-column: span 7; }
+            .area-gallery { grid-column: span 7; }
+            .area-faq { grid-column: span 5; }
+        }
+
+        @media (max-width: 991px) {
+            .area-header,
+            .area-safety,
+            .area-overview,
+            .area-features,
+            .area-gallery,
+            .area-faq {
+                grid-column: span 12;
+            }
+        }
+
+        .area-wide {
+            grid-column: span 12;
+        }
+
+        .app-icon-large {
+            width: 120px;
+            height: 120px;
+            border-radius: var(--radius-xl);
+            flex-shrink: 0;
+        }
+
+        .area-header h1 {
+            font-size: clamp(2rem, 4vw, 2.5rem);
+            line-height: 1.2;
+            font-weight: 700;
+            color: var(--color-text-primary);
+            margin-bottom: var(--space-2);
+        }
+
+        .app-tagline {
+            font-size: 1.25rem;
+            color: var(--color-text-secondary);
+            max-width: 620px;
+        }
+
+        .app-meta {
+            margin-top: var(--space-4);
+            color: var(--color-text-secondary);
+            font-size: 1rem;
+        }
+
+        .bento-card h2 {
+            margin-bottom: var(--space-4);
+            font-size: 1.5rem;
+            color: var(--color-text-primary);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding-bottom: var(--space-2);
+        }
+
+        .card-text {
+            color: var(--color-text-secondary);
+            line-height: 1.7;
+        }
+
+        .card-text + .card-text {
+            margin-top: var(--space-4);
+        }
+
+        .card-text a,
+        .faq-text a,
+        .format-note a {
+            color: var(--color-blue-300);
+        }
+
+        .card-text a:hover,
+        .faq-text a:hover,
+        .format-note a:hover {
+            color: var(--color-blue-400);
+        }
+
+        /* Features */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+            gap: var(--space-6);
+        }
+
+        .feature-item {
+            display: flex;
+            gap: var(--space-3);
+            min-width: 0;
+        }
+
+        .feature-icon-box {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--color-blue-300);
+        }
+
+        .feature-icon-box svg {
+            width: 24px;
+            height: 24px;
+        }
+
+        .feature-item h3 {
+            color: var(--color-text-primary);
+            font-size: 1rem;
+            margin-bottom: 2px;
+        }
+
+        .feature-item p {
+            font-size: 0.95rem;
+            color: var(--color-text-secondary);
+            line-height: 1.5;
+        }
+
+        /* Screenshots */
+        .gallery-title {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: var(--space-2);
+        }
+
+        .gallery-hint {
+            font-size: 0.9rem;
+            font-weight: normal;
+            color: var(--color-text-secondary);
+        }
+
+        .screenshot-scroll {
+            display: flex;
+            gap: var(--space-4);
+            overflow-x: auto;
+            padding-bottom: var(--space-4);
+            scrollbar-width: thin;
+            scrollbar-color: var(--color-accent) transparent;
+        }
+
+        .screenshot-scroll figure {
+            margin: 0;
+            flex-shrink: 0;
+        }
+
+        .screenshot-img {
+            height: 400px;
+            width: auto;
+            aspect-ratio: 1080 / 2347;
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            display: block;
+        }
+
+        .screenshot-scroll figcaption {
+            margin-top: var(--space-2);
+            font-size: 0.875rem;
+            color: var(--color-text-secondary);
+            text-align: center;
+        }
+
+        /* Safety links */
+        .safety-title {
+            margin-bottom: var(--space-4);
+            font-size: 1.1rem;
+            color: var(--color-text-primary);
+        }
+
+        .safety-link {
+            display: flex;
+            align-items: center;
+            gap: var(--space-3);
+            padding: var(--space-3);
+            min-height: 44px;
+            border-radius: var(--radius-md);
+            color: var(--color-text-secondary);
+            transition: all 0.2s;
+            overflow-wrap: anywhere;
+        }
+
+        .safety-link svg {
+            flex-shrink: 0;
+        }
+
+        .safety-link:hover {
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+        }
+
+        .safety-note {
+            margin-top: var(--space-4);
+            padding-top: var(--space-4);
+            font-size: 0.9rem;
+            line-height: 1.6;
+            color: var(--color-text-secondary);
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        /* FAQ */
+        .faq-summary {
+            padding: var(--space-4);
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: var(--radius-md);
+            margin-bottom: var(--space-3);
+            cursor: pointer;
+            font-weight: 500;
+            color: var(--color-text-primary);
+            transition: background 0.2s;
+        }
+
+        .faq-summary:hover {
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        details[open] .faq-summary {
+            background: rgba(128, 179, 255, 0.15);
+        }
+
+        .faq-text {
+            padding: 0 var(--space-4) var(--space-4);
+            color: var(--color-text-secondary);
+            line-height: 1.7;
+        }
+
+        /* Format table */
+        .table-scroll {
+            overflow-x: auto;
+        }
+
+        .format-table {
+            width: 100%;
+            border-collapse: collapse;
+            color: var(--color-text-secondary);
+        }
+
+        .format-table th,
+        .format-table td {
+            padding: var(--space-2) var(--space-4) var(--space-2) 0;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            vertical-align: top;
+        }
+
+        .format-table th {
+            color: var(--color-text-primary);
+            white-space: nowrap;
+        }
+
+        .format-note {
+            margin-top: var(--space-4);
+            color: var(--color-text-secondary);
+            line-height: 1.7;
+        }
+
+        @media (max-width: 640px) {
+            .bento-card { padding: var(--space-6) var(--space-4); }
+            .area-header { flex-direction: column; align-items: flex-start; gap: var(--space-4); }
+            .area-header > div { width: 100%; }
+            .app-icon-large { width: 88px; height: 88px; }
+            .area-header h1 { overflow-wrap: anywhere; }
+            .app-tagline { font-size: 1.0625rem; }
+            .screenshot-img { height: 360px; }
+        }
+    
+        /* Three columns are too narrow on a phone: one block for each row. */
+        @media (max-width: 640px) {
+            .format-table thead { position: absolute; left: -9999px; }
+            .format-table tr { display: block; padding: var(--space-3) 0; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+            .format-table td { display: block; padding: 2px 0; border-bottom: none; }
+            .format-table td:first-child { color: var(--color-text-primary); font-weight: 600; }
+        }
+    </style>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://appmavenstudio.com/"}, {"@type": "ListItem", "position": 2, "name": "Apps", "item": "https://appmavenstudio.com/apps/"}, {"@type": "ListItem", "position": 3, "name": "Cross Stitch Pattern Maker App", "item": "https://appmavenstudio.com/apps/cross-stitch/"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Cross Stitch Pattern Maker App", "operatingSystem": "iOS, iPadOS", "applicationCategory": "LifestyleApplication", "description": "Turn a photo into a cross stitch pattern, or open the PDF charts you already own and mark every stitch. For iPhone and iPad.", "image": "https://appmavenstudio.com/assets/images/apps/cross-stitch/icon.webp", "url": "https://appmavenstudio.com/apps/cross-stitch/", "author": {"@type": "Organization", "name": "AppMaven Studio", "url": "https://appmavenstudio.com/"}}
+  </script>
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- site:header -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="navbar-container">
+        <a href="/" class="navbar-logo" aria-label="AppMaven Studio Home">
+          <img src="/assets/images/logo/appmaven_logo-96.webp" alt="AppMaven Studio logo" width="32" height="32"
+            style="height: 32px; width: 32px; border-radius: 8px;">
+          <span>AppMaven Studio</span>
+        </a>
+
+        <button class="navbar-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="navbar-menu" role="menubar">
+          <li role="none"><a href="/" role="menuitem">Home</a></li>
+          <li role="none"><a href="/apps/" role="menuitem" class="active">Apps</a></li>
+          <li role="none"><a href="/blog/" role="menuitem">Blog</a></li>
+          <li role="none"><a href="/about/" role="menuitem">About</a></li>
+          <li role="none"><a href="/support/" role="menuitem">Support</a></li>
+        </ul>
+      </div>
+    </nav>
+    <!-- /site:header -->
+
+    <div class="cosmic-background"></div>
+
+    <main id="main-content" style="padding-top: calc(var(--header-height) + var(--space-4)); padding-bottom: var(--space-12);">
+
+        <div class="bento-container">
+
+            <!-- 1. Header -->
+            <div class="bento-card area-header">
+                <img src="/assets/images/apps/cross-stitch/icon.webp" alt="App icon: a coral cross stitch with a needle pulling the thread" class="app-icon-large" width="512" height="512">
+                <div>
+                    <h1>Cross Stitch Pattern Maker App</h1>
+                    <p class="app-tagline">Turn a photo into a cross stitch pattern, or open the PDF charts you already own. Mark every stitch and always know what is left.</p>
+                    <p class="app-meta">iPhone and iPad &middot; iOS 15 or later &middot; 6&nbsp;languages</p>
+                    <p class="app-meta">Coming to the App Store.</p>
+                </div>
+            </div>
+
+            <!-- 2. Safety and support -->
+            <div class="bento-card area-safety">
+                <h2 class="safety-title" style="border-bottom: none; padding-bottom: 0;">Privacy &amp; Support</h2>
+                <div style="display: flex; flex-direction: column; gap: var(--space-2);">
+                    <a href="/apps/cross-stitch/privacy-policy.html" class="safety-link">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        </svg>
+                        Privacy Policy
+                    </a>
+                    <a href="/apps/cross-stitch/terms-of-service.html" class="safety-link">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                            <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8" />
+                        </svg>
+                        Terms of Use
+                    </a>
+                    <a href="mailto:hacong86@gmail.com?subject=Cross%20Stitch%20support" class="safety-link">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" />
+                            <path d="M22 6l-10 7L2 6" />
+                        </svg>
+                        Email support
+                    </a>
+                </div>
+                <p class="safety-note">Your patterns and photos stay on your device, and there is no account. Exporting a PDF without Pro shows a Google ad; <a href="/apps/cross-stitch/privacy-policy.html#advertising" style="color: var(--color-blue-300);">see what Google collects</a>.</p>
+            </div>
+
+            <!-- 3. Overview -->
+            <div class="bento-card area-overview">
+                <h2>One smooth chart instead of twelve pages</h2>
+                <p class="card-text">
+                    A PDF chart is made for paper. On a phone you scroll between pages, lose your place and count the same row again.
+                </p>
+                <p class="card-text">
+                    This app reads the chart in your PDF and turns it into a single grid you can tap. Finished stitches show in color, and the rest keep their symbols. Pick up your needle a week later and you know exactly where you stopped.
+                </p>
+                <p class="card-text">
+                    No pattern yet? Choose a photo of your pet or your garden, and the app makes a chart you can stitch, with thread numbers and a shopping list.
+                </p>
+            </div>
+
+            <!-- 4. Features -->
+            <div class="bento-card area-features">
+                <h2>Key Features</h2>
+                <div class="feature-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon-box"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><path d="M14 2v6h6" /></svg></div>
+                        <div>
+                            <h3>Open your PDF charts</h3>
+                            <p>The pages are joined into one chart. A photo or scan of a paper chart works too.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon-box"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" /></svg></div>
+                        <div>
+                            <h3>Mark as you stitch</h3>
+                            <p>Tap or swipe to mark stitches, and undo at any time. Every mark is saved right away.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon-box"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="M21 21l-5-5" /></svg></div>
+                        <div>
+                            <h3>One thread at a time</h3>
+                            <p>Highlight a single color, see how many stitches are left and jump to the next one.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon-box"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2" /><circle cx="9" cy="10" r="2" /><path d="M21 16l-5-5-8 9" /></svg></div>
+                        <div>
+                            <h3>Patterns from photos</h3>
+                            <p>Choose the width and the number of threads. No scattered single stitches, and you can paint over eyes and faces to keep them sharp.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon-box"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12" /><path d="M3 6l1 1 2-2M3 12l1 1 2-2M3 18l1 1 2-2" /></svg></div>
+                        <div>
+                            <h3>Shopping list</h3>
+                            <p>See how many skeins of each DMC color you need for your fabric, and tick off what you have.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon-box"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V2h12v7" /><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" /><path d="M6 14h12v8H6z" /></svg></div>
+                        <div>
+                            <h3>Print your own chart</h3>
+                            <p>Export a PDF with symbols, a thread list and the number of skeins.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Screenshots -->
+            <div class="bento-card area-gallery">
+                <h2 class="gallery-title">
+                    In Action
+                    <span class="gallery-hint">Swipe to see more</span>
+                </h2>
+                <div class="screenshot-scroll" tabindex="0" role="region" aria-label="Screenshots">
+                    <figure>
+                        <img src="/assets/images/apps/cross-stitch/s1-photo-to-pattern.webp" alt="A photo of a ginger cat next to the 60 by 75 cross stitch pattern made from it, with size, stitch count and thread list" class="screenshot-img" width="1080" height="2347" loading="lazy">
+                        <figcaption>4,500 stitches, 24 threads</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="/assets/images/apps/cross-stitch/s2-track-pdf-chart.webp" alt="A wildflower chart, 58 percent done, with finished stitches in color and open stitches as symbols" class="screenshot-img" width="1080" height="2347" loading="lazy">
+                        <figcaption>Finished stitches in color</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="/assets/images/apps/cross-stitch/s3-one-thread.webp" alt="The same chart with only the red thread DMC 817 highlighted and 79 stitches left" class="screenshot-img" width="1080" height="2347" loading="lazy">
+                        <figcaption>Only red, 79 stitches left</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="/assets/images/apps/cross-stitch/s4-next-stitch.webp" alt="Close view of the cat pattern with a frame around the next stitch to make" class="screenshot-img" width="1080" height="2347" loading="lazy">
+                        <figcaption>A frame marks your place</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="/assets/images/apps/cross-stitch/s5-keep-sharp.webp" alt="The cat photo with the eyes and nose painted over so they stay sharp in the pattern" class="screenshot-img" width="1080" height="2347" loading="lazy">
+                        <figcaption>Eyes and nose stay clear</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="/assets/images/apps/cross-stitch/s6-shopping-list.webp" alt="Shopping list of DMC threads with skeins, two of them ticked off" class="screenshot-img" width="1080" height="2347" loading="lazy">
+                        <figcaption>Skeins for your fabric</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="/assets/images/apps/cross-stitch/s7-print.webp" alt="Two printed pages: a picture of the finished cat and the chart with symbols" class="screenshot-img" width="1080" height="2347" loading="lazy">
+                        <figcaption>A cover and the chart</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="/assets/images/apps/cross-stitch/s8-library.webp" alt="The My patterns screen with a wildflower pattern, 2,808 of 4,800 stitches done" class="screenshot-img" width="1080" height="2347" loading="lazy">
+                        <figcaption>2,808 of 4,800 stitches</figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <!-- 6. FAQ -->
+            <div class="bento-card area-faq">
+                <h2>FAQ</h2>
+
+                <details>
+                    <summary class="faq-summary">Which PDF patterns can it read?</summary>
+                    <div class="faq-text">
+                        Charts with a grid and symbols, over one page or many. Not every PDF can be read, and a PDF that only shows photos of the finished piece has no chart to mark. You see the result and can correct it before you start.
+                    </div>
+                </details>
+
+                <details>
+                    <summary class="faq-summary">Can I use a chart that is only on paper?</summary>
+                    <div class="faq-text">
+                        Yes. Take a flat, sharp photo or a scan, save it to Files and open it like a PDF.
+                    </div>
+                </details>
+
+                <details>
+                    <summary class="faq-summary">What is free and what is Pro?</summary>
+                    <div class="faq-text">
+                        Patterns up to 5,000 stitches are always free to mark. Larger ones can be marked for 14 days with a free trial that does not renew by itself. Exporting a PDF is free after you watch an ad. Pro removes the limit and the ads, as a one-time purchase or a monthly subscription.
+                    </div>
+                </details>
+
+                <details>
+                    <summary class="faq-summary">What happens after the 14 days?</summary>
+                    <div class="faq-text">
+                        You keep everything you marked and can still open the pattern. To mark more of a pattern above 5,000 stitches, you need Pro.
+                    </div>
+                </details>
+
+                <details>
+                    <summary class="faq-summary">Are my patterns and photos uploaded?</summary>
+                    <div class="faq-text">
+                        No. They stay on your iPhone or iPad, and there is no account. Details are in the <a href="/apps/cross-stitch/privacy-policy.html">Privacy Policy</a>.
+                    </div>
+                </details>
+
+                <details>
+                    <summary class="faq-summary">How do I move to a new iPhone or iPad?</summary>
+                    <div class="faq-text">
+                        In Settings, tap Back up now and save the file. On the new device, choose Restore from a file. Your patterns come back with every finished stitch.
+                    </div>
+                </details>
+
+                <details>
+                    <summary class="faq-summary">Which thread brand does it use?</summary>
+                    <div class="faq-text">
+                        DMC stranded cotton numbers. DMC is a trademark of its owner, and this app is not affiliated with or endorsed by DMC.
+                    </div>
+                </details>
+            </div>
+
+            <!-- 7. What can be opened -->
+            <div class="bento-card area-wide">
+                <h2>What can I open?</h2>
+                <div class="table-scroll">
+                <table class="format-table">
+                    <thead>
+                        <tr><th>You have</th><th>The app</th><th>Good to know</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>A PDF chart</td><td>Joins the pages into one grid and reads the thread list</td><td>You can check and correct the result before you start</td></tr>
+                        <tr><td>A photo or scan of a paper chart</td><td>Reads the grid inside the frame you set</td><td>Flat, sharp and evenly lit pictures work best</td></tr>
+                        <tr><td>A photo of your pet or family</td><td>Makes a new pattern with DMC colors</td><td>Paint over eyes and faces to keep them sharp</td></tr>
+                        <tr><td>A backup made with the app</td><td>Brings back your patterns and finished stitches</td><td>You choose which patterns to restore</td></tr>
+                    </tbody>
+                </table>
+                </div>
+                <p class="format-note">Thread colors on a screen are a guide. Check them against real thread or a color card before you buy.</p>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- site:footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-column">
+            <div style="display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-4);">
+              <img src="/assets/images/logo/appmaven_logo-96.webp" alt="AppMaven Studio logo" width="32" height="32"
+                style="height: 32px; width: 32px; border-radius: 8px;">
+              <span style="font-size: var(--text-xl); font-weight: var(--font-bold);">AppMaven Studio</span>
+            </div>
+            <p style="color: var(--color-text-secondary); margin-bottom: var(--space-4); line-height: 1.6;">
+              Focused mobile apps and casual games by an independent developer in Vietnam, each built around one clear job.
+            </p>
+          </div>
+          <div class="footer-column">
+            <h2>Quick Links</h2>
+            <ul>
+              <li><a href="/">Home</a></li>
+              <li><a href="/apps/">Apps</a></li>
+              <li><a href="/blog/">Blog</a></li>
+              <li><a href="/about/">About</a></li>
+              <li><a href="/support/">Support</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h2>Legal</h2>
+            <ul>
+              <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+              <li><a href="/terms-of-service.html">Terms of Service</a></li>
+              <li><a href="/data-deletion/">Data Deletion</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h2>Contact</h2>
+            <ul>
+              <li><a href="mailto:support@appmavenstudio.com">support@appmavenstudio.com</a></li>
+              <li><a href="mailto:hacong86@gmail.com">hacong86@gmail.com</a></li>
+              <li><a href="tel:+84972865336">+84 972 865 336</a></li>
+              <li><a href="https://github.com/hacong86" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 AppMaven Studio. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+    <!-- /site:footer -->
+
+    <script src="/assets/js/main.js"></script>
+
+</body>
+
+</html>
