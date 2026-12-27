@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('consent', 'default', { ad_storage: 'denied', analytics_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', region: ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'GB', 'CH'] });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZBQGFRBN6K"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-ZBQGFRBN6K');
+  </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nail Salon Menu &amp; Translator for iPhone and iPad</title>
+    <meta name="description" content="A picture menu for the nail table. Clients point at what they want, and technicians read it and reply in five languages. For iPhone and iPad.">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://appmavenstudio.com/apps/nail-salon-menu/">
+    <meta property="og:title" content="Nail Salon Menu &amp; Translator for iPhone and iPad">
+    <meta property="og:description" content="A picture menu for the nail table. Clients point at what they want, and technicians read it and reply in five languages. For iPhone and iPad.">
+    <meta property="og:image" content="https://appmavenstudio.com/assets/images/apps/nail-salon-menu/s1-design.webp">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nail Salon Menu &amp; Translator for iPhone and iPad">
+    <meta name="twitter:description" content="A picture menu for the nail table. Clients point at what they want, and technicians read it and reply in five languages. For iPhone and iPad.">
+    <meta name="twitter:image" content="https://appmavenstudio.com/assets/images/apps/nail-salon-menu/s1-design.webp">
+
+    <link rel="canonical" href="https://appmavenstudio.com/apps/nail-salon-menu/">
+    <link rel="icon" type="image/png" href="/assets/images/logo/appmaven_logo-96.png">
+
+    <link rel="stylesheet" href="/assets/css/variables.css">
+    <link rel="stylesheet" href="/assets/css/main.css">
+    <link rel="stylesheet" href="/assets/css/components.css">
+
+    <style>
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+            top: 0;
+            z-index: 2000;
+            padding: var(--space-3) var(--space-4);
+            background: var(--color-accent);
+            color: #fff;
+            border-radius: 0 0 var(--radius-md) 0;
+        }
+
+        .skip-link:focus {
+            left: 0;
+        }
+
+        /* Bento Grid Layout (AppMaven Page Style v1) */
+        .bento-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: var(--space-8) var(--space-4);
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: var(--space-6);
+        }
+
+        @media (min-width: 768px) {
+            .bento-container {
+                padding: var(--space-8);
+            }
+        }
+
+        .bento-card {
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-xl);
+            padding: var(--space-8);
+            overflow: hidden;
+            position: relative;
+            min-width: 0;
+            background: rgba(17, 24, 39, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+        }
+
+        .bento-card:hover {
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .area-header {
+            grid-column: span 12;
+            display: flex;
+            align-items: center;
+            gap: var(--space-8);
+        }
+
+        .area-header > div {
+            min-width: 0;
+        }
+
+        @media (min-width: 992px) {
+            .area-header { grid-column: span 9; }
+            .area-safety { grid-column: span 3; }
+            .area-overview { grid-column: span 5; }
+            .area-features { grid-column: span 7; }
+            .area-gallery { grid-column: span 7; }
+            .area-faq { grid-column: span 5; }
+        }
+
+        @media (max-width: 991px) {
+            .area-header,
+            .area-safety,
+            .area-overview,
+            .area-features,
+            .area-gallery,
+            .area-faq {
+                grid-column: span 12;
+            }
+        }
+
+        .area-wide {
+            grid-column: span 12;
+        }
+
+        .app-icon-large {
+            width: 120px;
+            height: 120px;
+            border-radius: var(--radius-xl);
+            flex-shrink: 0;
+        }
+
+        .area-header h1 {
+            font-size: clamp(2rem, 4vw, 2.5rem);
+            line-height: 1.2;
+            font-weight: 700;
+            color: var(--color-text-primary);
+            margin-bottom: var(--space-2);
+        }
+
+        .app-tagline {
+            font-size: 1.25rem;
+            color: var(--color-text-secondary);
+            max-width: 620px;
+        }
+
+        .app-meta {
+            margin-top: var(--space-4);
+            color: var(--color-text-secondary);
+            font-size: 1rem;
+        }
+
+        .bento-card h2 {
+            margin-bottom: var(--space-4);
+            font-size: 1.5rem;
+            color: var(--color-text-primary);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding-bottom: var(--space-2);
+        }
+
+        .card-text {
+            color: var(--color-text-secondary);
+            line-height: 1.7;
+        }
+
+        .card-text + .card-text {
+            margin-top: var(--space-4);
+        }
+
+        .card-text a,
+        .faq-text a,
+        .format-note a {
+            color: var(--color-blue-300);
+        }
+
+        .card-text a:hover,
+        .faq-text a:hover,
+        .format-note a:hover {
+            color: var(--color-blue-400);
+        }
+
+        /* Features */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+            gap: var(--space-6);
+        }
+
+        .feature-item {
+            display: flex;
+            gap: var(--space-3);
+            min-width: 0;
+        }
+
+        .feature-icon-box {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--color-blue-300);
+        }
+
+        .feature-icon-box svg {
+            width: 24px;
+            height: 24px;
+        }
+
+        .feature-item h3 {
+            color: var(--color-text-primary);
+            font-size: 1rem;
+            margin-bottom: 2px;
+        }
+
+        .feature-item p {
+            font-size: 0.95rem;
+            color: var(--color-text-secondary);
+            line-height: 1.5;
+        }
+
+        /* Screenshots */
+        .gallery-title {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: var(--space-2);
+        }
+
+        .gallery-hint {
+            font-size: 0.9rem;
+            font-weight: normal;
+            color: var(--color-text-secondary);
+        }
+
+        .screenshot-scroll {
+            display: flex;
+            gap: var(--space-4);
+            overflow-x: auto;
+            padding-bottom: var(--space-4);
+            scrollbar-width: thin;
+            scrollbar-color: var(--color-accent) transparent;
+        }
+
+        .screenshot-scroll figure {
+            margin: 0;
+            flex-shrink: 0;
+        }
+
+        .screenshot-img {
+            height: 400px;
+            width: auto;
+            aspect-ratio: 900 / 1544;
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            display: block;
+        }
+
+        .screenshot-scroll figcaption {
+            margin-top: var(--space-2);
+            font-size: 0.875rem;
+            color: var(--color-text-secondary);
+            text-align: center;
+        }
+
+        /* Safety links */
+        .safety-title {
+            margin-bottom: var(--space-4);
+            font-size: 1.1rem;
+            color: var(--color-text-primary);
+        }
+
+        .safety-link {
+            display: flex;
+            align-items: center;
+            gap: var(--space-3);
+            padding: var(--space-3);
+            min-height: 44px;
+            border-radius: var(--radius-md);
+            color: var(--color-text-secondary);
+            transition: all 0.2s;
+            overflow-wrap: anywhere;
+        }
+
+        .safety-link svg {
+            flex-shrink: 0;
+        }
+
+        .safety-link:hover {
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+        }
+
+        .safety-note {
+            margin-top: var(--space-4);
+            padding-top: var(--space-4);
+            font-size: 0.9rem;
+            line-height: 1.6;
+            color: var(--color-text-secondary);
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        /* FAQ */
+        .faq-summary {
+            padding: var(--space-4);
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: var(--radius-md);
+            margin-bottom: var(--space-3);
+            cursor: pointer;
+            font-weight: 500;
+            color: var(--color-text-primary);
+            transition: background 0.2s;
+        }
+
+        .faq-summary:hover {
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        details[open] .faq-summary {
+            background: rgba(128, 179, 255, 0.15);
+        }
+
+        .faq-text {
+            padding: 0 var(--space-4) var(--space-4);
+            color: var(--color-text-secondary);
+            line-height: 1.7;
+        }
+
+        /* Format table */
+        .table-scroll {
+            overflow-x: auto;
+        }
+
+        .format-table {
+            width: 100%;
+            border-collapse: collapse;
+            color: var(--color-text-secondary);
+        }
+
+        .format-table th,
+        .format-table td {
+            padding: var(--space-2) var(--space-4) var(--space-2) 0;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            vertical-align: top;
+        }
+
+        .format-table th {
+            color: var(--color-text-primary);
+            white-space: nowrap;
+        }
+
+        .format-note {
+            margin-top: var(--space-4);
+            color: var(--color-text-secondary);
+            line-height: 1.7;
+        }
+
+        @media (max-width: 640px) {
+            .bento-card { padding: var(--space-6) var(--space-4); }
+            .area-header { flex-direction: column; align-items: flex-start; gap: var(--space-4); }
+            .area-header > div { width: 100%; }
+            .app-icon-large { width: 88px; height: 88px; }
+            .area-header h1 { overflow-wrap: anywhere; }
+            .app-tagline { font-size: 1.0625rem; }
+            .screenshot-img { height: 360px; }
+        }
+    
+        /* Three columns are too narrow on a phone: one block for each row. */
+        @media (max-width: 640px) {
+            .format-table thead { position: absolute; left: -9999px; }
+            .format-table tr { display: block; padding: var(--space-3) 0; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+            .format-table td { display: block; padding: 2px 0; border-bottom: none; }
+            .format-table td:first-child { color: var(--color-text-primary); font-weight: 600; }
+        }
+    </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://appmavenstudio.com/"}, {"@type": "ListItem", "position": 2, "name": "Apps", "item": "https://appmavenstudio.com/apps/"}, {"@type": "ListItem", "position": 3, "name": "Nail Salon Menu & Translator", "item": "https://appmavenstudio.com/apps/nail-salon-menu/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does it translate anything I say?", "acceptedAnswer": {"@type": "Answer", "text": "No. It translates a prepared set of nail salon phrases, answers and menu choices. It does not listen to speech or translate text you type."}}, {"@type": "Question", "name": "What is free and what is paid?", "acceptedAnswer": {"@type": "Answer", "text": "The picture board, all five languages, three design photos and eight phrases are free. Technician unlocks all 40 phrases, your own prices, custom options and up to 60 photos. Salon adds numbered polish colors, your salon’s name and logo, up to 500 photos and copying a board between devices. Both renew monthly or yearly until you cancel."}}, {"@type": "Question", "name": "Does it work without internet?", "acceptedAnswer": {"@type": "Answer", "text": "The board, phrases and fixed English audio are on the device. Amounts and the other languages use the voices in iOS, so download those first in the iOS speech settings. Buying or restoring a plan needs a connection."}}, {"@type": "Question", "name": "Is the voice a real person?", "acceptedAnswer": {"@type": "Answer", "text": "No. Fixed English lines use an AI-generated voice that comes with the app. Other lines use the iOS system voice."}}, {"@type": "Question", "name": "Do clients need an account?", "acceptedAnswer": {"@type": "Answer", "text": "No. Nobody signs in, and the app does not ask for names or phone numbers. Choices are cleared when you tap New customer, or after three hours."}}, {"@type": "Question", "name": "I hear nothing when I tap a phrase. What should I check?", "acceptedAnswer": {"@type": "Answer", "text": "Turn the volume up. If the app says a voice is missing, install it in the iOS speech settings, come back and tap the speaker again."}}, {"@type": "Question", "name": "How do I cancel?", "acceptedAnswer": {"@type": "Answer", "text": "Open your Apple subscriptions and cancel there. Deleting the app does not cancel a subscription."}}]}</script>
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- site:header -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="navbar-container">
+        <a href="/" class="navbar-logo" aria-label="AppMaven Studio Home">
+          <img src="/assets/images/logo/appmaven_logo-96.webp" alt="AppMaven Studio logo" width="32" height="32"
+            style="height: 32px; width: 32px; border-radius: 8px;">
+          <span>AppMaven Studio</span>
+        </a>
+
+        <button class="navbar-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="navbar-menu" role="menubar">
+          <li role="none"><a href="/" role="menuitem">Home</a></li>
+          <li role="none"><a href="/apps/" role="menuitem" class="active">Apps</a></li>
+          <li role="none"><a href="/blog/" role="menuitem">Blog</a></li>
+          <li role="none"><a href="/about/" role="menuitem">About</a></li>
+          <li role="none"><a href="/support/" role="menuitem">Support</a></li>
+        </ul>
+      </div>
+    </nav>
+    <!-- /site:header -->
+
+    <div class="cosmic-background"></div>
+
+    <main id="main-content" style="padding-top: calc(var(--header-height) + var(--space-4)); padding-bottom: var(--space-12);">
+        <div class="bento-container">
+            <!-- 1. Header -->
+            <div class="bento-card area-header">
+                <img src="/assets/images/apps/nail-salon-menu/icon.webp" alt="App icon: a bottle of wine red nail polish with a gold cap" class="app-icon-large" width="512" height="512">
+                <div>
+                    <h1>Nail Salon Menu &amp; Translator</h1>
+                    <p class="app-tagline">Your client points at a picture. You read the order in your own language, ask with a tap and get the answer back.</p>
+                    <p class="app-meta">iPhone and iPad &middot; iOS 16 or later &middot; 5&nbsp;languages</p>
+                    <p class="app-meta">Coming to the App Store. Shown as Nail Menu on the Home Screen.</p>
+                </div>
+            </div>
+            <!-- 2. Safety and support -->
+            <div class="bento-card area-safety">
+                <h2 class="safety-title" style="border-bottom: none; padding-bottom: 0;">Privacy &amp; Support</h2>
+                <div style="display: flex; flex-direction: column; gap: var(--space-2);">
+                    <a href="/apps/nail-salon-menu/privacy-policy.html" class="safety-link">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        </svg>
+                        Privacy Policy
+                    </a>
+                    <a href="/apps/nail-salon-menu/terms-of-service.html" class="safety-link">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                            <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8" />
+                        </svg>
+                        Terms of Use
+                    </a>
+                    <a href="mailto:support@appmavenstudio.com?subject=Nail%20Menu%20support" class="safety-link">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" />
+                            <path d="M22 6l-10 7L2 6" />
+                        </svg>
+                        Email support
+                    </a>
+                </div>
+                <p class="safety-note">No account and no ads. The client’s choices stay on the device and are cleared for the next visit.</p>
+            </div>
+            <!-- 3. Overview -->
+            <div class="bento-card area-overview">
+                <h2>One device on the nail table, two languages</h2>
+                <p class="card-text">
+                    Coffin or almond? How long? Is that drill too hot? These small questions decide whether a client goes home happy, and they are hard to ask when the two of you do not share a language.
+                </p>
+                <p class="card-text">
+                    Nail Menu puts the choices in pictures. The client taps, and the technician sees the order in the language they read best.
+                </p>
+                <p class="card-text">
+                    While you work, tap a phrase to have it spoken. The client answers with a button, and you see the reply translated.
+                </p>
+            </div>
+            <!-- 4. Features -->
+            <div class="bento-card area-features">
+                <h2>Key Features</h2>
+                <div class="feature-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon-box"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2" /><circle cx="9" cy="10" r="2" /><path d="M21 16l-5-5-8 9" /></svg></div>
+                        <div>
+                            <h3>Choose by picture</h3>
+                            <p>Service, shape, length, color, finish and design. The nails on the hand change with every tap.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon-box"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" /></svg></div>
+                        <div>
+                            <h3>Five languages, set for each side</h3>
+                            <p>English, Vietnamese, Spanish, Simplified Chinese and Korean.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon-box"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" /><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12" /></svg></div>
+                        <div>
+                            <h3>Tap a phrase, hear it spoken</h3>
+                            <p>Ask if the drill feels too hot or the length is right, in the client’s language.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon-box"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z" /><path d="M9 12l2 2 4-4" /></svg></div>
+                        <div>
+                            <h3>Answers in one tap</h3>
+                            <p>The client taps a reply such as “A little”. You read it in your own language.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon-box"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 16H3z" /><path d="M12 10v4M12 16.5v.5" /></svg></div>
+                        <div>
+                            <h3>Care notes stay in view</h3>
+                            <p>Sensitive skin, an allergy or “don’t cut my cuticles” stays at the top of the technician’s side.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon-box"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5l2 2M20 4v5h-5M20 12a8 8 0 0 1-14 5l-2-2M4 20v-5h5" /></svg></div>
+                        <div>
+                            <h3>Face each other on iPad</h3>
+                            <p>The client’s half turns around toward them. On iPhone, switch sides and pass it across.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- 5. Screenshots -->
+            <div class="bento-card area-gallery">
+                <h2 class="gallery-title">
+                    In Action
+                    <span class="gallery-hint">Swipe to see more</span>
+                </h2>
+                <div class="screenshot-scroll" tabindex="0" role="region" aria-label="Screenshots">
+                    <figure>
+                        <img src="/assets/images/apps/nail-salon-menu/s1-design.webp" alt="The client’s side with a hand in wine red almond nails and picture choices for the nail design" class="screenshot-img" width="900" height="1544" loading="lazy">
+                        <figcaption>Every tap changes the nails</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="/assets/images/apps/nail-salon-menu/s2-phrases.webp" alt="The technician’s side with the client’s order and questions such as Does the drill feel too hot, with Spanish under each one" class="screenshot-img" width="900" height="1544" loading="lazy">
+                        <figcaption>Spanish under each phrase</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="/assets/images/apps/nail-salon-menu/s3-question.webp" alt="The drill question in Spanish with three large answers for the client to tap" class="screenshot-img" width="900" height="1544" loading="lazy">
+                        <figcaption>Large answers to tap</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="/assets/images/apps/nail-salon-menu/s4-answer.webp" alt="The technician’s side with the client’s translated reply in a banner above the order" class="screenshot-img" width="900" height="1544" loading="lazy">
+                        <figcaption>The reply comes back in English</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="/assets/images/apps/nail-salon-menu/s5-details.webp" alt="The full order with service, shape, length, color, design and care notes" class="screenshot-img" width="900" height="1544" loading="lazy">
+                        <figcaption>The whole order on one card</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="/assets/images/apps/nail-salon-menu/s6-languages.webp" alt="The list of five languages" class="screenshot-img" width="900" height="1544" loading="lazy">
+                        <figcaption>Change language mid-visit</figcaption>
+                    </figure>
+                </div>
+            </div>
+            <!-- 6. FAQ -->
+            <div class="bento-card area-faq">
+                <h2>FAQ</h2>
+                <details>
+                    <summary class="faq-summary">Does it translate anything I say?</summary>
+                    <div class="faq-text">
+                        No. It translates a prepared set of nail salon phrases, answers and menu choices. It does not listen to speech or translate text you type.
+                    </div>
+                </details>
+                <details>
+                    <summary class="faq-summary">What is free and what is paid?</summary>
+                    <div class="faq-text">
+                        The picture board, all five languages, three design photos and eight phrases are free. Technician unlocks all 40 phrases, your own prices, custom options and up to 60 photos. Salon adds numbered polish colors, your salon’s name and logo, up to 500 photos and copying a board between devices. Both renew monthly or yearly until you cancel.
+                    </div>
+                </details>
+                <details>
+                    <summary class="faq-summary">Does it work without internet?</summary>
+                    <div class="faq-text">
+                        The board, phrases and fixed English audio are on the device. Amounts and the other languages use the voices in iOS, so download those first in the iOS speech settings. Buying or restoring a plan needs a connection.
+                    </div>
+                </details>
+                <details>
+                    <summary class="faq-summary">Is the voice a real person?</summary>
+                    <div class="faq-text">
+                        No. Fixed English lines use an AI-generated voice that comes with the app. Other lines use the iOS system voice.
+                    </div>
+                </details>
+                <details>
+                    <summary class="faq-summary">Do clients need an account?</summary>
+                    <div class="faq-text">
+                        No. Nobody signs in, and the app does not ask for names or phone numbers. Choices are cleared when you tap New customer, or after three hours.
+                    </div>
+                </details>
+                <details>
+                    <summary class="faq-summary">I hear nothing when I tap a phrase. What should I check?</summary>
+                    <div class="faq-text">
+                        Turn the volume up. If the app says a voice is missing, install it in the iOS speech settings, come back and tap the speaker again.
+                    </div>
+                </details>
+                <details>
+                    <summary class="faq-summary">How do I cancel?</summary>
+                    <div class="faq-text">
+                        Open <a href="https://apps.apple.com/account/subscriptions">your Apple subscriptions</a> and cancel there. Deleting the app does not cancel a subscription.
+                    </div>
+                </details>
+            </div>
+            <!-- 7. Help -->
+            <div class="bento-card area-wide">
+                <h2>Help</h2>
+                <div class="table-scroll">
+                <table class="format-table">
+                    <thead>
+                        <tr><th>To do this</th><th>In the app</th></tr>
+                    </thead>
+                    <tbody><tr><td>Start a visit</td><td>Pick the language you read and the one most clients use, then tap Start. The client begins with the service.</td></tr><tr><td>Pass the iPhone</td><td>Switch between the customer and technician sides at the top. On iPad both sides are on screen, and you can change which way the client’s side faces in Settings.</td></tr><tr><td>Change the client’s language</td><td>Tap the language next to Speak to customer. It changes for this visit only. The usual language is in Settings.</td></tr><tr><td>See a total</td><td>With a Technician or Salon plan, open Checkout, choose Set salon prices and enter a price for every item the client picked. Enter 0 for anything included. Price changes apply to the next client.</td></tr><tr><td>Copy your board</td><td>With Salon on both devices, export the board in Settings, save it to Files and import it on the other device. Importing replaces the board there, so save a copy first.</td></tr><tr><td>Report a wrong translation</td><td>Hold a phrase on the technician’s side, then choose Copy or Mail. Please leave out client details.</td></tr><tr><td>Begin again</td><td>Tap New customer before the next person sits down.</td></tr>
+                    </tbody>
+                </table>
+                </div>
+                <p class="format-note">Still stuck? Write to <a href="mailto:support@appmavenstudio.com?subject=Nail%20Menu%20support" style="color: var(--color-blue-300);">support@appmavenstudio.com</a>. Colors on a screen are a guide, so check them against the real polish under your table light.</p>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- site:footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-column">
+            <div style="display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-4);">
+              <img src="/assets/images/logo/appmaven_logo-96.webp" alt="AppMaven Studio logo" width="32" height="32"
+                style="height: 32px; width: 32px; border-radius: 8px;">
+              <span style="font-size: var(--text-xl); font-weight: var(--font-bold);">AppMaven Studio</span>
+            </div>
+            <p style="color: var(--color-text-secondary); margin-bottom: var(--space-4); line-height: 1.6;">
+              Focused mobile apps and casual games by an independent developer in Vietnam, each built around one clear job.
+            </p>
+          </div>
+          <div class="footer-column">
+            <h2>Quick Links</h2>
+            <ul>
+              <li><a href="/">Home</a></li>
+              <li><a href="/apps/">Apps</a></li>
+              <li><a href="/blog/">Blog</a></li>
+              <li><a href="/about/">About</a></li>
+              <li><a href="/support/">Support</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h2>Legal</h2>
+            <ul>
+              <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+              <li><a href="/terms-of-service.html">Terms of Service</a></li>
+              <li><a href="/data-deletion/">Data Deletion</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h2>Contact</h2>
+            <ul>
+              <li><a href="mailto:support@appmavenstudio.com">support@appmavenstudio.com</a></li>
+              <li><a href="mailto:hacong86@gmail.com">hacong86@gmail.com</a></li>
+              <li><a href="tel:+84972865336">+84 972 865 336</a></li>
+              <li><a href="https://github.com/hacong86" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 AppMaven Studio. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+    <!-- /site:footer -->
+
+    <script src="/assets/js/main.js"></script>
+
+</body>
+
+</html>
