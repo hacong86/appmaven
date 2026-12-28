@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('consent', 'default', { ad_storage: 'denied', analytics_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', region: ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'GB', 'CH'] });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZBQGFRBN6K"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-ZBQGFRBN6K');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Silly Little Guys: Life Sim | Funny Life Simulator for Android</title>
+  <meta name="description" content="Silly Little Guys is a funny life simulator for Android. Name tiny people after your friends, drop them in a dollhouse and watch 1,000 silly stories.">
+  <link rel="canonical" href="https://appmavenstudio.com/apps/silly-little-guys/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://appmavenstudio.com/apps/silly-little-guys/">
+  <meta property="og:title" content="Silly Little Guys: Life Sim | Funny Life Simulator for Android">
+  <meta property="og:description" content="Silly Little Guys is a funny life simulator for Android. Name tiny people after your friends, drop them in a dollhouse and watch 1,000 silly stories.">
+  <meta property="og:image" content="https://appmavenstudio.com/assets/images/apps/silly-little-guys/feature.webp">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Silly Little Guys: Life Sim | Funny Life Simulator for Android">
+  <meta name="twitter:description" content="Silly Little Guys is a funny life simulator for Android. Name tiny people after your friends, drop them in a dollhouse and watch 1,000 silly stories.">
+  <meta name="twitter:image" content="https://appmavenstudio.com/assets/images/apps/silly-little-guys/feature.webp">
+
+  <link rel="icon" type="image/png" href="/assets/images/logo/appmaven_logo-96.png">
+  <link rel="stylesheet" href="/assets/css/variables.css">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+
+  <style>
+    .skip-link { position: absolute; left: -9999px; top: 0; z-index: 2000; padding: var(--space-3) var(--space-4); background: var(--color-accent); color: #fff; border-radius: 0 0 var(--radius-md) 0; }
+    .skip-link:focus { left: 0; }
+    .bento-container { max-width: 1200px; margin: 0 auto; padding: var(--space-8) var(--space-4); display: grid; grid-template-columns: repeat(12, 1fr); gap: var(--space-6); }
+    .bento-card { min-width: 0; padding: var(--space-8); overflow: hidden; background: rgba(17, 24, 39, 0.7); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--glass-border); border-radius: var(--radius-xl); box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3); }
+    .bento-card { grid-column: span 12; }
+    .bento-card h1 { margin-bottom: var(--space-2); color: var(--color-text-primary); font-size: clamp(2rem, 4vw, 2.5rem); line-height: 1.2; }
+    .bento-card h2 { margin-bottom: var(--space-4); padding-bottom: var(--space-2); color: var(--color-text-primary); font-size: 1.5rem; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+    .bento-card h3 { margin-bottom: var(--space-2); color: var(--color-text-primary); font-size: 1.0625rem; }
+    .bento-card p { color: var(--color-text-secondary); line-height: 1.7; }
+    .bento-card p + p { margin-top: var(--space-4); }
+    .area-header { display: flex; align-items: center; gap: var(--space-8); }
+    .area-header .lead { max-width: 600px; font-size: 1.25rem; }
+    .area-header .state { margin-top: var(--space-5); }
+    .app-icon-large { width: 120px; height: 120px; border-radius: var(--radius-xl); flex-shrink: 0; }
+    .area-safety { display: flex; flex-direction: column; justify-content: center; }
+    .safety-link { display: block; padding: var(--space-3) 0; color: var(--color-blue-300); }
+    .safety-link:hover { color: var(--color-blue-400); }
+    .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: var(--space-6); }
+    .screenshot-scroll { display: flex; gap: var(--space-4); overflow-x: auto; padding-bottom: var(--space-4); scrollbar-width: thin; }
+    .screenshot-img { width: auto; height: 400px; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: var(--radius-lg); }
+    .faq-summary { display: flex; justify-content: space-between; align-items: center; min-height: 48px; margin-bottom: var(--space-3); padding: var(--space-3) var(--space-4); background: rgba(255, 255, 255, 0.03); border-radius: var(--radius-md); color: var(--color-text-primary); font-weight: 500; cursor: pointer; }
+    .faq-summary:hover, details[open] .faq-summary { background: rgba(255, 255, 255, 0.08); }
+    .faq-text { padding: 0 var(--space-4) var(--space-4); color: var(--color-text-secondary); line-height: 1.7; }
+    @media (min-width: 992px) {
+      .area-header { grid-column: span 9; } .area-safety { grid-column: span 3; }
+      .area-overview { grid-column: span 5; } .area-features { grid-column: span 7; }
+      .area-gallery { grid-column: span 7; } .area-faq { grid-column: span 5; }
+    }
+    @media (max-width: 640px) {
+      .bento-card { padding: var(--space-6) var(--space-4); }
+      .area-header { flex-direction: column; align-items: flex-start; gap: var(--space-4); }
+      .area-header > div { width: 100%; min-width: 0; }
+      .app-icon-large { width: 88px; height: 88px; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://appmavenstudio.com/apps/silly-little-guys/#webpage",
+   "url": "https://appmavenstudio.com/apps/silly-little-guys/",
+   "name": "Silly Little Guys: Life Sim | Funny Life Simulator for Android",
+   "description": "Silly Little Guys is a funny life simulator for Android. Name tiny people after your friends, drop them in a dollhouse and watch 1,000 silly stories.",
+   "inLanguage": "en-US",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "AppMaven Studio",
+    "url": "https://appmavenstudio.com/"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://appmavenstudio.com/apps/silly-little-guys/#app",
+   "name": "Silly Little Guys: Life Sim",
+   "applicationCategory": "GameApplication",
+   "operatingSystem": "Android",
+   "genre": [
+    "Simulation",
+    "Casual"
+   ],
+   "image": "https://appmavenstudio.com/assets/images/apps/silly-little-guys/feature.webp",
+   "screenshot": [
+    "https://appmavenstudio.com/assets/images/apps/silly-little-guys/s1-name-them.webp",
+    "https://appmavenstudio.com/assets/images/apps/silly-little-guys/s2-pick-them-up.webp",
+    "https://appmavenstudio.com/assets/images/apps/silly-little-guys/s3-punchline.webp",
+    "https://appmavenstudio.com/assets/images/apps/silly-little-guys/s4-everything-talks.webp",
+    "https://appmavenstudio.com/assets/images/apps/silly-little-guys/s5-cactus.webp",
+    "https://appmavenstudio.com/assets/images/apps/silly-little-guys/s6-strangers.webp",
+    "https://appmavenstudio.com/assets/images/apps/silly-little-guys/s7-evening-news.webp",
+    "https://appmavenstudio.com/assets/images/apps/silly-little-guys/s8-send-it.webp"
+   ],
+   "privacyPolicy": "https://appmavenstudio.com/apps/silly-little-guys/privacy-policy.html",
+   "termsOfService": "https://appmavenstudio.com/apps/silly-little-guys/terms-of-service.html",
+   "publisher": {
+    "@type": "Organization",
+    "name": "AppMaven Studio",
+    "url": "https://appmavenstudio.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://appmavenstudio.com/apps/silly-little-guys/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I need an account?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. There is no sign-up and no login. Your house is saved on your phone."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the game show ads?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Some ads you choose to watch for a guest, a rare story or more coins. From your third day in the house, a full-screen ad can also appear between days. A one-time purchase removes the ads between days."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What can I buy?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Everything is optional: no ads between days, room for ten more people, an office pack, a wedding pack and a monthly pass. Google Play handles the payment."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens when I get a new phone?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If you copy your old phone directly to the new one during setup, Android can take your house along. Not every phone can do this, so keep the old one until you have seen your house on the new one. Purchases come back by themselves with the Google account that bought them."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who is it for?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Players aged 16 and over who enjoy silly humour. The jokes are about fridges, bosses and roommates."
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- site:header -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="navbar-container">
+      <a href="/" class="navbar-logo" aria-label="AppMaven Studio Home">
+        <img src="/assets/images/logo/appmaven_logo-96.webp" alt="AppMaven Studio logo" width="32" height="32"
+          style="height: 32px; width: 32px; border-radius: 8px;">
+        <span>AppMaven Studio</span>
+      </a>
+
+      <button class="navbar-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="navbar-menu" role="menubar">
+        <li role="none"><a href="/" role="menuitem">Home</a></li>
+        <li role="none"><a href="/apps/" role="menuitem" class="active">Apps</a></li>
+        <li role="none"><a href="/blog/" role="menuitem">Blog</a></li>
+        <li role="none"><a href="/about/" role="menuitem">About</a></li>
+        <li role="none"><a href="/support/" role="menuitem">Support</a></li>
+      </ul>
+    </div>
+  </nav>
+  <!-- /site:header -->
+
+  <div class="cosmic-background"></div>
+
+  <main id="main-content" style="padding-top: calc(var(--header-height) + var(--space-4)); padding-bottom: var(--space-12);">
+    <div class="bento-container">
+
+      <section class="bento-card area-header">
+        <img src="/assets/images/apps/silly-little-guys/icon.webp" alt="Silly Little Guys icon: a startled man lifted by the top of his head" width="512" height="512" class="app-icon-large">
+        <div>
+          <h1>Silly Little Guys: Life Sim</h1>
+          <p class="lead">Put the people you know in a tiny house. Then watch it all go wrong.</p>
+          <p class="state">A simulation game for Android phones and tablets, coming to Google Play.</p>
+        </div>
+      </section>
+
+      <section class="bento-card area-safety">
+        <h2>Privacy and help</h2>
+        <a href="/apps/silly-little-guys/privacy-policy.html" class="safety-link">Privacy Policy</a>
+        <a href="/apps/silly-little-guys/terms-of-service.html" class="safety-link">Terms of Service</a>
+        <a href="/apps/silly-little-guys/privacy-policy.html#data-retention-and-deletion" class="safety-link">Deleting your data</a>
+        <a href="/support/" class="safety-link">Support</a>
+      </section>
+
+      <section class="bento-card area-overview">
+        <h2>A house full of people you know</h2>
+        <p>Name your little guys after your boss, your best friend or your grandma. Pick one up, drop them in a room and see what happens.</p>
+        <p>Change the name, the face and the personality. The stories cast the right person for the part, friendships grow, grudges happen, and single grown-ups sometimes fall in love.</p>
+        <p>One day in the house takes a few minutes. Then Chicken reads the news about it.</p>
+      </section>
+
+      <section class="bento-card area-features">
+        <h2>What is in the house</h2>
+        <div class="feature-grid">
+            <div>
+              <h3>Pick them up, drop them in</h3>
+              <p>Lift somebody, swing them around while they scream, and let go over a room. Who is already in there decides what happens.</p>
+            </div>
+            <div>
+              <h3>1,000 silly stories</h3>
+              <p>929 in the base game and 71 in two optional story packs. They average about 14 seconds, and every one ends with a punchline.</p>
+            </div>
+            <div>
+              <h3>Everything talks</h3>
+              <p>The fridge has opinions. So do the lamp, the washing machine and the egg you were about to eat.</p>
+            </div>
+            <div>
+              <h3>54 strange guests</h3>
+              <p>Aliens, pirates, a mermaid who wants a refund, and a Grim Reaper who only came to change a battery.</p>
+            </div>
+            <div>
+              <h3>The evening news</h3>
+              <p>At the end of each day, Chicken reads the news. It is about your house. It is always about your house.</p>
+            </div>
+            <div>
+              <h3>Made to share</h3>
+              <p>Send a snapshot of the punchline or a short video with sound to the person it is about.</p>
+            </div>
+        </div>
+      </section>
+
+      <section class="bento-card area-gallery">
+        <h2>Pictures from the game</h2>
+        <div class="screenshot-scroll" tabindex="0" aria-label="Screenshots">
+            <img src="/assets/images/apps/silly-little-guys/s1-name-them.webp" alt="Naming a round little man with a moustache My Boss and picking his personality." width="1080" height="1920" class="screenshot-img" loading="lazy">
+            <img src="/assets/images/apps/silly-little-guys/s2-pick-them-up.webp" alt="An open dollhouse with six rooms; a little man is being lifted and dropped into the kitchen." width="1080" height="1920" class="screenshot-img" loading="lazy">
+            <img src="/assets/images/apps/silly-little-guys/s3-punchline.webp" alt="The little boss stands in the kitchen and apologizes to the fridge, which has hurt eyes." width="1080" height="1920" class="screenshot-img" loading="lazy">
+            <img src="/assets/images/apps/silly-little-guys/s4-everything-talks.webp" alt="A crying pink toilet says that nobody ever asks what it wants." width="1080" height="1920" class="screenshot-img" loading="lazy">
+            <img src="/assets/images/apps/silly-little-guys/s5-cactus.webp" alt="On the rooftop, a potted cactus and a red balloon find out how much they have in common while grandma watches." width="1080" height="1920" class="screenshot-img" loading="lazy">
+            <img src="/assets/images/apps/silly-little-guys/s6-strangers.webp" alt="The Grim Reaper visits the living room to remind someone about a smoke alarm battery." width="1080" height="1920" class="screenshot-img" loading="lazy">
+            <img src="/assets/images/apps/silly-little-guys/s7-evening-news.webp" alt="A chicken reads the evening news about the little boss and a stolen sock." width="1080" height="1920" class="screenshot-img" loading="lazy">
+            <img src="/assets/images/apps/silly-little-guys/s8-send-it.webp" alt="A share card with a green alien and the little boss, with buttons to send a photo or a clip." width="1080" height="1920" class="screenshot-img" loading="lazy">
+        </div>
+      </section>
+
+      <section class="bento-card area-faq">
+        <h2>Questions</h2>
+          <details>
+            <summary class="faq-summary">Do I need an account?</summary>
+            <div class="faq-text">No. There is no sign-up and no login. Your house is saved on your phone.</div>
+          </details>
+          <details>
+            <summary class="faq-summary">Does the game show ads?</summary>
+            <div class="faq-text">Yes. Some ads you choose to watch for a guest, a rare story or more coins. From your third day in the house, a full-screen ad can also appear between days. A one-time purchase removes the ads between days.</div>
+          </details>
+          <details>
+            <summary class="faq-summary">What can I buy?</summary>
+            <div class="faq-text">Everything is optional: no ads between days, room for ten more people, an office pack, a wedding pack and a monthly pass. Google Play handles the payment.</div>
+          </details>
+          <details>
+            <summary class="faq-summary">What happens when I get a new phone?</summary>
+            <div class="faq-text">If you copy your old phone directly to the new one during setup, Android can take your house along. Not every phone can do this, so keep the old one until you have seen your house on the new one. Purchases come back by themselves with the Google account that bought them.</div>
+          </details>
+          <details>
+            <summary class="faq-summary">Who is it for?</summary>
+            <div class="faq-text">Players aged 16 and over who enjoy silly humour. The jokes are about fridges, bosses and roommates.</div>
+          </details>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- site:footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-column">
+          <div style="display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-4);">
+            <img src="/assets/images/logo/appmaven_logo-96.webp" alt="AppMaven Studio logo" width="32" height="32"
+              style="height: 32px; width: 32px; border-radius: 8px;">
+            <span style="font-size: var(--text-xl); font-weight: var(--font-bold);">AppMaven Studio</span>
+          </div>
+          <p style="color: var(--color-text-secondary); margin-bottom: var(--space-4); line-height: 1.6;">
+            Focused mobile apps and casual games by an independent developer in Vietnam, each built around one clear job.
+          </p>
+        </div>
+        <div class="footer-column">
+          <h2>Quick Links</h2>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/apps/">Apps</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/support/">Support</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="/terms-of-service.html">Terms of Service</a></li>
+            <li><a href="/data-deletion/">Data Deletion</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="mailto:support@appmavenstudio.com">support@appmavenstudio.com</a></li>
+            <li><a href="mailto:hacong86@gmail.com">hacong86@gmail.com</a></li>
+            <li><a href="tel:+84972865336">+84 972 865 336</a></li>
+            <li><a href="https://github.com/hacong86" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 AppMaven Studio. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <!-- /site:footer -->
+
+  <script src="/assets/js/main.js"></script>
+</body>
+
+</html>
