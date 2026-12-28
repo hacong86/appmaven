@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('consent', 'default', { ad_storage: 'denied', analytics_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', region: ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'GB', 'CH'] });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZBQGFRBN6K"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-ZBQGFRBN6K');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Cat Eats World: Eat Everything | Cat Eating Game for Android</title>
+  <meta name="description" content="Cat Eats World is a cat eating game for Android. Start as a 12 cm kitten, eat the street and the city, outgrow what hunts you and swallow the Moon.">
+  <link rel="canonical" href="https://appmavenstudio.com/apps/cat-eats-world/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://appmavenstudio.com/apps/cat-eats-world/">
+  <meta property="og:title" content="Cat Eats World: Eat Everything | Cat Eating Game for Android">
+  <meta property="og:description" content="Cat Eats World is a cat eating game for Android. Start as a 12 cm kitten, eat the street and the city, outgrow what hunts you and swallow the Moon.">
+  <meta property="og:image" content="https://appmavenstudio.com/assets/images/apps/cat-eats-world/feature.webp">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cat Eats World: Eat Everything | Cat Eating Game for Android">
+  <meta name="twitter:description" content="Cat Eats World is a cat eating game for Android. Start as a 12 cm kitten, eat the street and the city, outgrow what hunts you and swallow the Moon.">
+  <meta name="twitter:image" content="https://appmavenstudio.com/assets/images/apps/cat-eats-world/feature.webp">
+
+  <link rel="icon" type="image/png" href="/assets/images/logo/appmaven_logo-96.png">
+  <link rel="stylesheet" href="/assets/css/variables.css">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+
+  <style>
+    .skip-link { position: absolute; left: -9999px; top: 0; z-index: 2000; padding: var(--space-3) var(--space-4); background: var(--color-accent); color: #fff; border-radius: 0 0 var(--radius-md) 0; }
+    .skip-link:focus { left: 0; }
+    .bento-container { max-width: 1200px; margin: 0 auto; padding: var(--space-8) var(--space-4); display: grid; grid-template-columns: repeat(12, 1fr); gap: var(--space-6); }
+    .bento-card { min-width: 0; padding: var(--space-8); overflow: hidden; background: rgba(17, 24, 39, 0.7); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--glass-border); border-radius: var(--radius-xl); box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3); }
+    .bento-card { grid-column: span 12; }
+    .bento-card h1 { margin-bottom: var(--space-2); color: var(--color-text-primary); font-size: clamp(2rem, 4vw, 2.5rem); line-height: 1.2; }
+    .bento-card h2 { margin-bottom: var(--space-4); padding-bottom: var(--space-2); color: var(--color-text-primary); font-size: 1.5rem; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+    .bento-card h3 { margin-bottom: var(--space-2); color: var(--color-text-primary); font-size: 1.0625rem; }
+    .bento-card p { color: var(--color-text-secondary); line-height: 1.7; }
+    .bento-card p + p { margin-top: var(--space-4); }
+    .area-header { display: flex; align-items: center; gap: var(--space-8); }
+    .area-header .lead { max-width: 600px; font-size: 1.25rem; }
+    .area-header .state { margin-top: var(--space-5); }
+    .app-icon-large { width: 120px; height: 120px; border-radius: var(--radius-xl); flex-shrink: 0; }
+    .overview-art { display: block; width: 100%; height: auto; margin-top: var(--space-6); border-radius: var(--radius-lg); }
+    .area-safety { display: flex; flex-direction: column; justify-content: center; }
+    .safety-link { display: block; padding: var(--space-3) 0; color: var(--color-blue-300); }
+    .safety-link:hover { color: var(--color-blue-400); }
+    .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: var(--space-6); }
+    .screenshot-scroll { display: flex; gap: var(--space-4); overflow-x: auto; padding-bottom: var(--space-4); scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, 0.3) transparent; }
+    .screenshot-img { width: auto; height: 400px; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: var(--radius-lg); }
+    .faq-summary { display: flex; justify-content: space-between; align-items: center; min-height: 48px; margin-bottom: var(--space-3); padding: var(--space-3) var(--space-4); background: rgba(255, 255, 255, 0.03); border-radius: var(--radius-md); color: var(--color-text-primary); font-weight: 500; cursor: pointer; }
+    .faq-summary:hover, details[open] .faq-summary { background: rgba(255, 255, 255, 0.08); }
+    .faq-text { padding: 0 var(--space-4) var(--space-4); color: var(--color-text-secondary); line-height: 1.7; }
+    @media (min-width: 992px) {
+      .area-header { grid-column: span 9; } .area-safety { grid-column: span 3; }
+      .area-overview { grid-column: span 5; } .area-features { grid-column: span 7; }
+      .area-gallery { grid-column: span 7; } .area-faq { grid-column: span 5; }
+    }
+    @media (max-width: 640px) {
+      .bento-container { column-gap: 0; }
+      .bento-card { padding: var(--space-6) var(--space-4); }
+      .area-header { flex-direction: column; align-items: flex-start; gap: var(--space-4); }
+      .area-header > div { width: 100%; min-width: 0; }
+      .app-icon-large { width: 88px; height: 88px; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://appmavenstudio.com/apps/cat-eats-world/#webpage",
+   "url": "https://appmavenstudio.com/apps/cat-eats-world/",
+   "name": "Cat Eats World: Eat Everything | Cat Eating Game for Android",
+   "description": "Cat Eats World is a cat eating game for Android. Start as a 12 cm kitten, eat the street and the city, outgrow what hunts you and swallow the Moon.",
+   "inLanguage": "en-US",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "AppMaven Studio",
+    "url": "https://appmavenstudio.com/"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://appmavenstudio.com/apps/cat-eats-world/#app",
+   "name": "Cat Eats World: Eat Everything",
+   "applicationCategory": "GameApplication",
+   "operatingSystem": "Android",
+   "genre": [
+    "Casual",
+    "Arcade"
+   ],
+   "image": "https://appmavenstudio.com/assets/images/apps/cat-eats-world/feature.webp",
+   "screenshot": [
+    "https://appmavenstudio.com/assets/images/apps/cat-eats-world/s1-start-tiny.webp",
+    "https://appmavenstudio.com/assets/images/apps/cat-eats-world/s2-eat-the-street.webp",
+    "https://appmavenstudio.com/assets/images/apps/cat-eats-world/s3-eat-your-hunters.webp",
+    "https://appmavenstudio.com/assets/images/apps/cat-eats-world/s4-steal-their-power.webp",
+    "https://appmavenstudio.com/assets/images/apps/cat-eats-world/s5-outgrow-the-city.webp",
+    "https://appmavenstudio.com/assets/images/apps/cat-eats-world/s6-even-the-moon.webp",
+    "https://appmavenstudio.com/assets/images/apps/cat-eats-world/s7-collect-every-cat.webp",
+    "https://appmavenstudio.com/assets/images/apps/cat-eats-world/s8-play-at-night.webp"
+   ],
+   "subjectOf": [
+    {
+     "@type": "WebPage",
+     "name": "Privacy Policy",
+     "url": "https://appmavenstudio.com/apps/cat-eats-world/privacy-policy.html"
+    },
+    {
+     "@type": "WebPage",
+     "name": "Terms of Service",
+     "url": "https://appmavenstudio.com/apps/cat-eats-world/terms-of-service.html"
+    }
+   ],
+   "publisher": {
+    "@type": "Organization",
+    "name": "AppMaven Studio",
+    "url": "https://appmavenstudio.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://appmavenstudio.com/apps/cat-eats-world/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "When can I play it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The game is being prepared for Google Play. The download link will be on this page once it is out."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is it free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. It is free to download, shows ads and sells optional items."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who sees ads?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Players whose age group is 16 or over. Full-screen ads can appear between runs, and reward ads are always your choice. Players under 16 see no ads."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What can I buy?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Coin packs, two cats, a starter pack, and Remove Ads, which stops the full-screen ads between runs. You always see what you get before you pay, and there are no random items. Google Play handles the payment. Nothing is sold to players under 13, and Remove Ads is not offered to players under 16, who see no ads."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does the game ask for my birth year?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "To decide whether ads and purchases are available. Only an age group is saved on your device, never the year."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need an account?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Your progress is saved on your device. If backup is turned on in your Android settings, Android may bring it to a new device."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which languages does it speak?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "English, Spanish, Portuguese, German, French, Japanese, Korean and Indonesian."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who is it for?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Players aged 13 and over."
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- site:header -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="navbar-container">
+      <a href="/" class="navbar-logo" aria-label="AppMaven Studio Home">
+        <img src="/assets/images/logo/appmaven_logo-96.webp" alt="AppMaven Studio logo" width="32" height="32"
+          style="height: 32px; width: 32px; border-radius: 8px;">
+        <span>AppMaven Studio</span>
+      </a>
+
+      <button class="navbar-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="navbar-menu" role="menubar">
+        <li role="none"><a href="/" role="menuitem">Home</a></li>
+        <li role="none"><a href="/apps/" role="menuitem" class="active">Apps</a></li>
+        <li role="none"><a href="/blog/" role="menuitem">Blog</a></li>
+        <li role="none"><a href="/about/" role="menuitem">About</a></li>
+        <li role="none"><a href="/support/" role="menuitem">Support</a></li>
+      </ul>
+    </div>
+  </nav>
+  <!-- /site:header -->
+
+  <div class="cosmic-background"></div>
+
+  <main id="main-content" style="padding-top: calc(var(--header-height) + var(--space-4)); padding-bottom: var(--space-12);">
+    <div class="bento-container">
+
+      <section class="bento-card area-header">
+        <img src="/assets/images/apps/cat-eats-world/icon.webp" alt="Cat Eats World icon: an orange kitten with its mouth wide open and a tiny felt city on its tongue" width="512" height="512" class="app-icon-large">
+        <div>
+          <h1>Cat Eats World: Eat Everything</h1>
+          <p class="lead">You are a 12 cm cat next to a cookie. Eat it, keep eating, and finish with the Moon.</p>
+          <p class="state">A casual game for Android phones and tablets, coming to Google Play.</p>
+        </div>
+      </section>
+
+      <section class="bento-card area-safety">
+        <h2>Privacy and help</h2>
+        <a href="/apps/cat-eats-world/privacy-policy.html" class="safety-link">Privacy Policy</a>
+        <a href="/apps/cat-eats-world/terms-of-service.html" class="safety-link">Terms of Service</a>
+        <a href="/apps/cat-eats-world/privacy-policy.html#data-retention-and-deletion" class="safety-link">Deleting your data</a>
+        <a href="/support/" class="safety-link">Support</a>
+      </section>
+
+      <section class="bento-card area-overview">
+        <h2>From a cookie to the Moon</h2>
+        <p>Drag one finger to move. Anything smaller than your cat gets swallowed, and every bite makes you bigger. The chair that blocked your way a moment ago is now a snack.</p>
+        <p>You start among cookies and toy mice at home, then eat your way through the garden, the street and the city. Cars, buses and tower blocks all fit once you are big enough.</p>
+        <p>Runs are short. Keep an eye on the hunger bar, because an empty stomach ends the run.</p>
+        <img src="/assets/images/apps/cat-eats-world/feature.webp" alt="Giant orange cat about to bite a tower in a felt city, next to the Cat Eats World logo" width="1024" height="500" class="overview-art" loading="lazy">
+      </section>
+
+      <section class="bento-card area-features">
+        <h2>What is on the menu</h2>
+        <div class="feature-grid">
+            <div>
+              <h3>Eat what hunts you</h3>
+              <p>A robot vacuum, a cat catcher van and a tank chase you while you are small. Outgrow them, watch them run, then swallow them.</p>
+            </div>
+            <div>
+              <h3>Take their powers</h3>
+              <p>The vacuum gives you Suction, the van gives you Speed, and the tank gives you Laser Eyes that break buildings into bite-size pieces.</p>
+            </div>
+            <div>
+              <h3>Start a feeding frenzy</h3>
+              <p>Fill the bar and swallow things bigger than you for a few seconds. What you ate most turns you into a yarn ball, a paper cat or a wind-up cat.</p>
+            </div>
+            <div>
+              <h3>Six cats</h3>
+              <p>Each one has its own small gift. Some you unlock by playing, and two are sold for real money.</p>
+            </div>
+            <div>
+              <h3>More than 50 foods</h3>
+              <p>Fill your collection with everything you have eaten, and take on three new missions every day.</p>
+            </div>
+            <div>
+              <h3>A city at night</h3>
+              <p>Reach the Moon to open it, with faster hunters and double coins. A second world waits beyond the Moon, where the food has woken up.</p>
+            </div>
+        </div>
+      </section>
+
+      <section class="bento-card area-gallery">
+        <h2>Pictures from the game</h2>
+        <div class="screenshot-scroll" tabindex="0" aria-label="Screenshots">
+            <img src="/assets/images/apps/cat-eats-world/s1-start-tiny.webp" alt="A tiny orange kitten biting a cookie as big as its head, under the words Start tiny" width="720" height="1280" class="screenshot-img" loading="lazy">
+            <img src="/assets/images/apps/cat-eats-world/s2-eat-the-street.webp" alt="A car-sized cat chewing a bus at a crossing, under the words Eat the street" width="720" height="1280" class="screenshot-img" loading="lazy">
+            <img src="/assets/images/apps/cat-eats-world/s3-eat-your-hunters.webp" alt="A kitten opening its mouth to swallow a robot vacuum, under the words Eat your hunters" width="720" height="1280" class="screenshot-img" loading="lazy">
+            <img src="/assets/images/apps/cat-eats-world/s4-steal-their-power.webp" alt="A giant cat biting an angry toy tank in the street, under the words Steal their power" width="720" height="1280" class="screenshot-img" loading="lazy">
+            <img src="/assets/images/apps/cat-eats-world/s5-outgrow-the-city.webp" alt="A cat taller than the skyscrapers of a coastal city, under the words Outgrow the city" width="720" height="1280" class="screenshot-img" loading="lazy">
+            <img src="/assets/images/apps/cat-eats-world/s6-even-the-moon.webp" alt="A huge cat swallowing the Moon above the city, under the words Even the Moon" width="720" height="1280" class="screenshot-img" loading="lazy">
+            <img src="/assets/images/apps/cat-eats-world/s7-collect-every-cat.webp" alt="The Cats screen with six cats and Ninja Cat selected, under the words Collect every cat" width="720" height="1280" class="screenshot-img" loading="lazy">
+            <img src="/assets/images/apps/cat-eats-world/s8-play-at-night.webp" alt="A giant cat eating a building in the city at night, under the words Play at night" width="720" height="1280" class="screenshot-img" loading="lazy">
+        </div>
+      </section>
+
+      <section class="bento-card area-faq">
+        <h2>Questions</h2>
+          <details>
+            <summary class="faq-summary">When can I play it?</summary>
+            <div class="faq-text">The game is being prepared for Google Play. The download link will be on this page once it is out.</div>
+          </details>
+          <details>
+            <summary class="faq-summary">Is it free?</summary>
+            <div class="faq-text">Yes. It is free to download, shows ads and sells optional items.</div>
+          </details>
+          <details>
+            <summary class="faq-summary">Who sees ads?</summary>
+            <div class="faq-text">Players whose age group is 16 or over. Full-screen ads can appear between runs, and reward ads are always your choice. Players under 16 see no ads.</div>
+          </details>
+          <details>
+            <summary class="faq-summary">What can I buy?</summary>
+            <div class="faq-text">Coin packs, two cats, a starter pack, and Remove Ads, which stops the full-screen ads between runs. You always see what you get before you pay, and there are no random items. Google Play handles the payment. Nothing is sold to players under 13, and Remove Ads is not offered to players under 16, who see no ads.</div>
+          </details>
+          <details>
+            <summary class="faq-summary">Why does the game ask for my birth year?</summary>
+            <div class="faq-text">To decide whether ads and purchases are available. Only an age group is saved on your device, never the year.</div>
+          </details>
+          <details>
+            <summary class="faq-summary">Do I need an account?</summary>
+            <div class="faq-text">No. Your progress is saved on your device. If backup is turned on in your Android settings, Android may bring it to a new device.</div>
+          </details>
+          <details>
+            <summary class="faq-summary">Which languages does it speak?</summary>
+            <div class="faq-text">English, Spanish, Portuguese, German, French, Japanese, Korean and Indonesian.</div>
+          </details>
+          <details>
+            <summary class="faq-summary">Who is it for?</summary>
+            <div class="faq-text">Players aged 13 and over.</div>
+          </details>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- site:footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-column">
+          <div style="display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-4);">
+            <img src="/assets/images/logo/appmaven_logo-96.webp" alt="AppMaven Studio logo" width="32" height="32"
+              style="height: 32px; width: 32px; border-radius: 8px;">
+            <span style="font-size: var(--text-xl); font-weight: var(--font-bold);">AppMaven Studio</span>
+          </div>
+          <p style="color: var(--color-text-secondary); margin-bottom: var(--space-4); line-height: 1.6;">
+            Focused mobile apps and casual games by an independent developer in Vietnam, each built around one clear job.
+          </p>
+        </div>
+        <div class="footer-column">
+          <h2>Quick Links</h2>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/apps/">Apps</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/support/">Support</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="/terms-of-service.html">Terms of Service</a></li>
+            <li><a href="/data-deletion/">Data Deletion</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="mailto:support@appmavenstudio.com">support@appmavenstudio.com</a></li>
+            <li><a href="mailto:hacong86@gmail.com">hacong86@gmail.com</a></li>
+            <li><a href="tel:+84972865336">+84 972 865 336</a></li>
+            <li><a href="https://github.com/hacong86" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 AppMaven Studio. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <!-- /site:footer -->
+
+  <script src="/assets/js/main.js"></script>
+</body>
+
+</html>
