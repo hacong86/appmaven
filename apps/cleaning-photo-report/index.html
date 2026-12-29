@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('consent', 'default', { ad_storage: 'denied', analytics_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', region: ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'GB', 'CH'] });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZBQGFRBN6K"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-ZBQGFRBN6K');
+  </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cleaning Photo Report for iPhone and iPad</title>
+    <meta name="description" content="Take before and after cleaning photos room by room, see which ones are missing, cover private details and send one PDF. For iPhone and iPad.">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://appmavenstudio.com/apps/cleaning-photo-report/">
+    <meta property="og:title" content="Cleaning Photo Report for iPhone and iPad">
+    <meta property="og:description" content="Take before and after cleaning photos room by room, see which ones are missing, cover private details and send one PDF. For iPhone and iPad.">
+    <meta property="og:image" content="https://appmavenstudio.com/assets/images/apps/cleaning-photo-report/icon.webp">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Cleaning Photo Report for iPhone and iPad">
+    <meta name="twitter:description" content="Take before and after cleaning photos room by room, see which ones are missing, cover private details and send one PDF. For iPhone and iPad.">
+    <meta name="twitter:image" content="https://appmavenstudio.com/assets/images/apps/cleaning-photo-report/icon.webp">
+
+    <link rel="canonical" href="https://appmavenstudio.com/apps/cleaning-photo-report/">
+    <link rel="icon" type="image/png" href="/assets/images/logo/appmaven_logo-96.png">
+
+    <link rel="stylesheet" href="/assets/css/variables.css">
+    <link rel="stylesheet" href="/assets/css/main.css">
+    <link rel="stylesheet" href="/assets/css/components.css">
+
+    <style>
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+            top: 0;
+            z-index: 2000;
+            padding: var(--space-3) var(--space-4);
+            background: var(--color-accent);
+            color: #fff;
+            border-radius: 0 0 var(--radius-md) 0;
+        }
+
+        .skip-link:focus {
+            left: 0;
+        }
+
+        /* Bento Grid Layout (AppMaven Page Style v1) */
+        .bento-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: var(--space-8) var(--space-4);
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: var(--space-6);
+        }
+
+        @media (min-width: 768px) {
+            .bento-container {
+                padding: var(--space-8);
+            }
+        }
+
+        .bento-card {
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-xl);
+            padding: var(--space-8);
+            overflow: hidden;
+            position: relative;
+            min-width: 0;
+            background: rgba(17, 24, 39, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+        }
+
+        .bento-card:hover {
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .area-header {
+            grid-column: span 12;
+            display: flex;
+            align-items: center;
+            gap: var(--space-8);
+        }
+
+        .area-header > div {
+            min-width: 0;
+        }
+
+        @media (min-width: 992px) {
+            .area-header { grid-column: span 9; }
+            .area-safety { grid-column: span 3; }
+            .area-overview { grid-column: span 5; }
+            .area-features { grid-column: span 7; }
+            .area-gallery { grid-column: span 7; }
+            .area-faq { grid-column: span 5; }
+        }
+
+        @media (max-width: 991px) {
+            .area-header,
+            .area-safety,
+            .area-overview,
+            .area-features,
+            .area-gallery,
+            .area-faq {
+                grid-column: span 12;
+            }
+        }
+
+        .area-wide {
+            grid-column: span 12;
+        }
+
+        .app-icon-large {
+            width: 120px;
+            height: 120px;
+            border-radius: var(--radius-xl);
+            flex-shrink: 0;
+        }
+
+        .area-header h1 {
+            font-size: clamp(2rem, 4vw, 2.5rem);
+            line-height: 1.2;
+            font-weight: 700;
+            color: var(--color-text-primary);
+            margin-bottom: var(--space-2);
+        }
+
+        .app-tagline {
+            font-size: 1.25rem;
+            color: var(--color-text-secondary);
+            max-width: 620px;
+        }
+
+        .app-meta {
+            margin-top: var(--space-4);
+            color: var(--color-text-secondary);
+            font-size: 1rem;
+        }
+
+        .bento-card h2 {
+            margin-bottom: var(--space-4);
+            font-size: 1.5rem;
+            color: var(--color-text-primary);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding-bottom: var(--space-2);
+        }
+
+        .card-text {
+            color: var(--color-text-secondary);
+            line-height: 1.7;
+        }
+
+        .card-text + .card-text {
+            margin-top: var(--space-4);
+        }
+
+        .card-text a,
+        .faq-text a,
+        .format-note a {
+            color: var(--color-blue-300);
+        }
+
+        .card-text a:hover,
+        .faq-text a:hover,
+        .format-note a:hover {
+            color: var(--color-blue-400);
+        }
+
+        /* Features */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+            gap: var(--space-6);
+        }
+
+        .feature-item {
+            display: flex;
+            gap: var(--space-3);
+            min-width: 0;
+        }
+
+        .feature-icon-box {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--color-blue-300);
+        }
+
+        .feature-icon-box svg {
+            width: 24px;
+            height: 24px;
+        }
+
+        .feature-item h3 {
+            color: var(--color-text-primary);
+            font-size: 1rem;
+            margin-bottom: 2px;
+        }
+
+        .feature-item p {
+            font-size: 0.95rem;
+            color: var(--color-text-secondary);
+            line-height: 1.5;
+        }
+
+        /* Screenshots */
+        .gallery-title {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: var(--space-2);
+        }
+
+        .gallery-hint {
+            font-size: 0.9rem;
+            font-weight: normal;
+            color: var(--color-text-secondary);
+        }
+
+        .screenshot-scroll {
+            display: flex;
+            gap: var(--space-4);
+            overflow-x: auto;
+            padding-bottom: var(--space-4);
+            scrollbar-width: thin;
+            scrollbar-color: var(--color-accent) transparent;
+        }
+
+        .screenshot-scroll figure {
+            margin: 0;
+            flex-shrink: 0;
+        }
+
+        .screenshot-img {
+            height: 400px;
+            width: auto;
+            aspect-ratio: 900 / 1955;
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            display: block;
+        }
+
+        .screenshot-scroll figcaption {
+            margin-top: var(--space-2);
+            font-size: 0.875rem;
+            color: var(--color-text-secondary);
+            text-align: center;
+        }
+
+        /* Safety links */
+        .safety-title {
+            margin-bottom: var(--space-4);
+            font-size: 1.1rem;
+            color: var(--color-text-primary);
+        }
+
+        .safety-link {
+            display: flex;
+            align-items: center;
+            gap: var(--space-3);
+            padding: var(--space-3);
+            min-height: 44px;
+            border-radius: var(--radius-md);
+            color: var(--color-text-secondary);
+            transition: all 0.2s;
+            overflow-wrap: anywhere;
+        }
+
+        .safety-link svg {
+            flex-shrink: 0;
+        }
+
+        .safety-link:hover {
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+        }
+
+        .safety-note {
+            margin-top: var(--space-4);
+            padding-top: var(--space-4);
+            font-size: 0.9rem;
+            line-height: 1.6;
+            color: var(--color-text-secondary);
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        /* FAQ */
+        .faq-summary {
+            padding: var(--space-4);
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: var(--radius-md);
+            margin-bottom: var(--space-3);
+            cursor: pointer;
+            font-weight: 500;
+            color: var(--color-text-primary);
+            transition: background 0.2s;
+        }
+
+        .faq-summary:hover {
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        details[open] .faq-summary {
+            background: rgba(128, 179, 255, 0.15);
+        }
+
+        .faq-text {
+            padding: 0 var(--space-4) var(--space-4);
+            color: var(--color-text-secondary);
+            line-height: 1.7;
+        }
+
+        /* Format table */
+        .table-scroll {
+            overflow-x: auto;
+        }
+
+        .format-table {
+            width: 100%;
+            border-collapse: collapse;
+            color: var(--color-text-secondary);
+        }
+
+        .format-table th,
+        .format-table td {
+            padding: var(--space-2) var(--space-4) var(--space-2) 0;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            vertical-align: top;
+        }
+
+        .format-table th {
+            color: var(--color-text-primary);
+            white-space: nowrap;
+        }
+
+        .format-note {
+            margin-top: var(--space-4);
+            color: var(--color-text-secondary);
+            line-height: 1.7;
+        }
+
+        @media (max-width: 640px) {
+            .bento-card { padding: var(--space-6) var(--space-4); }
+            .area-header { flex-direction: column; align-items: flex-start; gap: var(--space-4); }
+            .area-header > div { width: 100%; }
+            .app-icon-large { width: 88px; height: 88px; }
+            .area-header h1 { overflow-wrap: anywhere; }
+            .app-tagline { font-size: 1.0625rem; }
+            .screenshot-img { height: 360px; }
+        }
+    
+        /* Three columns are too narrow on a phone: one block for each row. */
+        @media (max-width: 640px) {
+            .format-table thead { position: absolute; left: -9999px; }
+            .format-table tr { display: block; padding: var(--space-3) 0; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+            .format-table td { display: block; padding: 2px 0; border-bottom: none; }
+            .format-table td:first-child { color: var(--color-text-primary); font-weight: 600; }
+        }
+    </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://appmavenstudio.com/"}, {"@type": "ListItem", "position": 2, "name": "Apps", "item": "https://appmavenstudio.com/apps/"}, {"@type": "ListItem", "position": 3, "name": "Cleaning Photo Report", "item": "https://appmavenstudio.com/apps/cleaning-photo-report/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can the owner uncover what I covered?", "acceptedAnswer": {"@type": "Answer", "text": "No. The covered area is solid black in the PDF, and the part of the photo behind it is not in the file. The app keeps the uncovered photo on your device so you can change the cover later."}}, {"@type": "Question", "name": "What is free and what is paid?", "acceptedAnswer": {"@type": "Answer", "text": "Taking photos, editing and saving drafts are free, and you can create 3 free reports each month. Pro adds unlimited reports, your logo on new reports and your own room checklists. It renews monthly or yearly until you cancel."}}, {"@type": "Question", "name": "Where are my photos stored?", "acceptedAnswer": {"@type": "Answer", "text": "On your iPhone or iPad. The app has no account and does not upload photos or reports. They are not part of your iCloud or computer backup either, so save the PDFs you want to keep to Files."}}, {"@type": "Question", "name": "What if I could not get into a room?", "acceptedAnswer": {"@type": "Answer", "text": "Add a reason instead of the photo. The reason appears in the report, so the owner knows why the photo is missing."}}, {"@type": "Question", "name": "Can I fix a report I already sent?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Edit the job and create a new version. The earlier PDF stays as it was, and you can share it again at any time. The new version does not use another free report."}}, {"@type": "Question", "name": "Do I need internet?", "acceptedAnswer": {"@type": "Answer", "text": "Taking photos and creating the PDF work without a connection. Sending the PDF, buying Pro and restoring a purchase need one."}}, {"@type": "Question", "name": "How do I cancel?", "acceptedAnswer": {"@type": "Answer", "text": "Open your Apple subscriptions and cancel there. Deleting the app does not cancel a subscription."}}]}</script>
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- site:header -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="navbar-container">
+        <a href="/" class="navbar-logo" aria-label="AppMaven Studio Home">
+          <img src="/assets/images/logo/appmaven_logo-96.webp" alt="AppMaven Studio logo" width="32" height="32"
+            style="height: 32px; width: 32px; border-radius: 8px;">
+          <span>AppMaven Studio</span>
+        </a>
+
+        <button class="navbar-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="navbar-menu" role="menubar">
+          <li role="none"><a href="/" role="menuitem">Home</a></li>
+          <li role="none"><a href="/apps/" role="menuitem" class="active">Apps</a></li>
+          <li role="none"><a href="/blog/" role="menuitem">Blog</a></li>
+          <li role="none"><a href="/about/" role="menuitem">About</a></li>
+          <li role="none"><a href="/support/" role="menuitem">Support</a></li>
+        </ul>
+      </div>
+    </nav>
+    <!-- /site:header -->
+
+    <div class="cosmic-background"></div>
+
+    <main id="main-content" style="padding-top: calc(var(--header-height) + var(--space-4)); padding-bottom: var(--space-12);">
+        <div class="bento-container">
+            <div class="bento-card area-header">
+                <img src="/assets/images/apps/cleaning-photo-report/icon.webp" alt="App icon: a white panel beside a yellow panel with camera corners on dark green" class="app-icon-large" width="512" height="512">
+                <div>
+                    <h1>Cleaning Photo Report</h1>
+                    <p class="app-tagline">Take before and after photos room by room, see which ones are missing, and send the owner one PDF.</p>
+                    <p class="app-meta">iPhone and iPad &middot; iOS 18 or later &middot; English</p>
+                    <p class="app-meta">Coming to the App Store. Shown as Clean Report on the Home Screen.</p>
+                </div>
+            </div>
+            <div class="bento-card area-safety">
+                <h2 class="safety-title" style="border-bottom: none; padding-bottom: 0;">Privacy &amp; Support</h2>
+                <div style="display: flex; flex-direction: column; gap: var(--space-2);">
+                    <a href="/apps/cleaning-photo-report/privacy-policy.html" class="safety-link"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Privacy Policy</a>
+                    <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" class="safety-link"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6v20h12V6z"/><path d="M14 2v4h4M9 12h6M9 16h6"/></svg> Terms of Use (Apple)</a>
+                    <a href="mailto:support@appmavenstudio.com?subject=Clean%20Report%20support" class="safety-link"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg> Email support</a>
+                </div>
+                <p class="safety-note">No account and no ads. Photos and reports stay on your device until you share them.</p>
+            </div>
+            <div class="bento-card area-overview">
+                <h2>Check your photos before you lock the door</h2>
+                <p class="card-text">Owners and property managers often ask for photos after a cleaning. Loose pictures in a message are hard to match to a room, and it is easy to miss a gap until you have already left.</p>
+                <p class="card-text">Pick a room list, or repeat your last job. Take a before and an after photo of each angle. The app keeps count, so you can fix a gap while you are still there.</p>
+                <p class="card-text">When you are done, create the PDF and send it with any app on your device.</p>
+            </div>
+            <div class="bento-card area-features">
+                <h2>Key Features</h2>
+                <div class="feature-grid">
+                    <div class="feature-item"><div class="feature-icon-box"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 12l3 3 5-6"/></svg></div><div><h3>See what is missing</h3><p>Every photo you still need stays marked while you are at the property.</p></div></div>
+                    <div class="feature-item"><div class="feature-icon-box"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h4l2-3h4l2 3h4v11H4z"/><circle cx="12" cy="13" r="3"/></svg></div><div><h3>Match the before shot</h3><p>A faint view of the before photo helps you line up the after photo.</p></div></div>
+                    <div class="feature-item"><div class="feature-icon-box"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 10h8v5H8z" fill="currentColor"/></svg></div><div><h3>Cover private details</h3><p>Put solid black areas over faces, papers and screens.</p></div></div>
+                    <div class="feature-item"><div class="feature-icon-box"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6v20h12V6z"/><path d="M14 2v4h4M9 12h6M9 16h6"/></svg></div><div><h3>One PDF for the owner</h3><p>Rooms in order, with local date and time, and your invoice number if you add one.</p></div></div>
+                    <div class="feature-item"><div class="feature-icon-box"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5l2 2M20 4v5h-5M20 12a8 8 0 0 1-14 5l-2-2M4 20v-5h5"/></svg></div><div><h3>Repeat a job</h3><p>Start again with the same rooms and no old photos.</p></div></div>
+                    <div class="feature-item"><div class="feature-icon-box"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></div><div><h3>Find an old report</h3><p>Search by property or invoice number and share it again, or share a single room.</p></div></div>
+                </div>
+            </div>
+            <div class="bento-card area-gallery">
+                <h2 class="gallery-title">In Action <span class="gallery-hint">Swipe to see more</span></h2>
+                <div class="screenshot-scroll" tabindex="0" role="region" aria-label="Screenshots">
+                    <figure><img src="/assets/images/apps/cleaning-photo-report/s1-checklist.webp" alt="Checklist for a property with before and after photos and a yellow slot for a missing photo" class="screenshot-img" width="900" height="1955" loading="lazy"><figcaption>The yellow slot still needs a photo</figcaption></figure>
+                    <figure><img src="/assets/images/apps/cleaning-photo-report/s2-camera.webp" alt="Camera screen for the after photo of a bathroom sink with a faint view of the before photo on top" class="screenshot-img" width="900" height="1955" loading="lazy"><figcaption>The faint layer is the before photo</figcaption></figure>
+                    <figure><img src="/assets/images/apps/cleaning-photo-report/s3-cover.webp" alt="Bathroom photo with a black area over a Wi-Fi password on a note" class="screenshot-img" width="900" height="1955" loading="lazy"><figcaption>Drag to cover, then check it</figcaption></figure>
+                    <figure><img src="/assets/images/apps/cleaning-photo-report/s4-review.webp" alt="Review screen with the number of finished pairs in each room and the Create PDF button" class="screenshot-img" width="900" height="1955" loading="lazy"><figcaption>A last check before the PDF</figcaption></figure>
+                    <figure><img src="/assets/images/apps/cleaning-photo-report/s5-report.webp" alt="Finished report with a preview of a PDF page that shows a kitchen counter before and after" class="screenshot-img" width="900" height="1955" loading="lazy"><figcaption>The PDF, ready to share</figcaption></figure>
+                    <figure><img src="/assets/images/apps/cleaning-photo-report/s6-details.webp" alt="Saved report for a property with a list of rooms and a Share again button" class="screenshot-img" width="900" height="1955" loading="lazy"><figcaption>Share all rooms or just one</figcaption></figure>
+                </div>
+            </div>
+            <div class="bento-card area-faq">
+                <h2>FAQ</h2>
+                <details><summary class="faq-summary">Can the owner uncover what I covered?</summary><div class="faq-text">No. The covered area is solid black in the PDF, and the part of the photo behind it is not in the file. The app keeps the uncovered photo on your device so you can change the cover later.</div></details>
+                <details><summary class="faq-summary">What is free and what is paid?</summary><div class="faq-text">Taking photos, editing and saving drafts are free, and you can create 3 free reports each month. Pro adds unlimited reports, your logo on new reports and your own room checklists. It renews monthly or yearly until you cancel.</div></details>
+                <details><summary class="faq-summary">Where are my photos stored?</summary><div class="faq-text">On your iPhone or iPad. The app has no account and does not upload photos or reports. They are not part of your iCloud or computer backup either, so save the PDFs you want to keep to Files.</div></details>
+                <details><summary class="faq-summary">What if I could not get into a room?</summary><div class="faq-text">Add a reason instead of the photo. The reason appears in the report, so the owner knows why the photo is missing.</div></details>
+                <details><summary class="faq-summary">Can I fix a report I already sent?</summary><div class="faq-text">Yes. Edit the job and create a new version. The earlier PDF stays as it was, and you can share it again at any time. The new version does not use another free report.</div></details>
+                <details><summary class="faq-summary">Do I need internet?</summary><div class="faq-text">Taking photos and creating the PDF work without a connection. Sending the PDF, buying Pro and restoring a purchase need one.</div></details>
+                <details><summary class="faq-summary">How do I cancel?</summary><div class="faq-text">Open <a href="https://apps.apple.com/account/subscriptions">your Apple subscriptions</a> and cancel there. Deleting the app does not cancel a subscription.</div></details>
+            </div>
+        </div>
+    </main>
+
+    <!-- site:footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-column">
+            <div style="display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-4);">
+              <img src="/assets/images/logo/appmaven_logo-96.webp" alt="AppMaven Studio logo" width="32" height="32"
+                style="height: 32px; width: 32px; border-radius: 8px;">
+              <span style="font-size: var(--text-xl); font-weight: var(--font-bold);">AppMaven Studio</span>
+            </div>
+            <p style="color: var(--color-text-secondary); margin-bottom: var(--space-4); line-height: 1.6;">
+              Focused mobile apps and casual games by an independent developer in Vietnam, each built around one clear job.
+            </p>
+          </div>
+          <div class="footer-column">
+            <h2>Quick Links</h2>
+            <ul>
+              <li><a href="/">Home</a></li>
+              <li><a href="/apps/">Apps</a></li>
+              <li><a href="/blog/">Blog</a></li>
+              <li><a href="/about/">About</a></li>
+              <li><a href="/support/">Support</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h2>Legal</h2>
+            <ul>
+              <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+              <li><a href="/terms-of-service.html">Terms of Service</a></li>
+              <li><a href="/data-deletion/">Data Deletion</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h2>Contact</h2>
+            <ul>
+              <li><a href="mailto:support@appmavenstudio.com">support@appmavenstudio.com</a></li>
+              <li><a href="mailto:hacong86@gmail.com">hacong86@gmail.com</a></li>
+              <li><a href="tel:+84972865336">+84 972 865 336</a></li>
+              <li><a href="https://github.com/hacong86" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 AppMaven Studio. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+    <!-- /site:footer -->
+
+    <script src="/assets/js/main.js"></script>
+
+</body>
+
+</html>
