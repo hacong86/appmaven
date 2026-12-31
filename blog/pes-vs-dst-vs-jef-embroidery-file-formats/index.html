@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('consent', 'default', { ad_storage: 'denied', analytics_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', region: ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'GB', 'CH'] });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZBQGFRBN6K"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-ZBQGFRBN6K');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PES vs DST vs JEF: Embroidery File Formats Explained | AppMaven</title>
+  <meta name="description" content="Compare PES, DST, JEF, EXP and VP3 embroidery file formats by machine brand, thread color metadata and stitch limits, plus how to convert safely.">
+  <meta name="keywords" content="embroidery file formats, DST file, PES file, JEF file, PES vs DST, embroidery file converter, EXP file, VP3 file">
+  <meta name="author" content="AppMaven Team">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://appmavenstudio.com/blog/pes-vs-dst-vs-jef-embroidery-file-formats/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AppMaven Studio">
+  <meta property="og:url" content="https://appmavenstudio.com/blog/pes-vs-dst-vs-jef-embroidery-file-formats/">
+  <meta property="og:title" content="PES vs DST vs JEF: Embroidery File Formats Explained">
+  <meta property="og:description" content="Compare PES, DST, JEF, EXP and VP3 embroidery file formats by machine brand, thread colors and stitch commands before you hoop your next design.">
+  <meta property="og:image" content="https://appmavenstudio.com/assets/images/blog/pes-vs-dst-vs-jef-embroidery-file-formats.webp">
+  <meta property="article:published_time" content="2026-12-31T12:45:00+07:00">
+  <meta property="article:modified_time" content="2026-12-31T12:45:00+07:00">
+  <meta property="article:author" content="AppMaven Team">
+  <meta property="article:section" content="Machine Embroidery">
+  <meta property="article:tag" content="Embroidery File Formats">
+  <meta property="article:tag" content="PES">
+  <meta property="article:tag" content="DST">
+  <meta property="article:tag" content="JEF">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://appmavenstudio.com/blog/pes-vs-dst-vs-jef-embroidery-file-formats/">
+  <meta name="twitter:title" content="PES vs DST vs JEF: Embroidery File Formats Explained">
+  <meta name="twitter:description" content="Compare PES, DST, JEF, EXP and VP3 embroidery file formats by machine brand, thread color metadata and safe conversion steps.">
+  <meta name="twitter:image" content="https://appmavenstudio.com/assets/images/blog/pes-vs-dst-vs-jef-embroidery-file-formats.webp">
+
+  <link rel="icon" type="image/png" href="/assets/images/logo/appmaven_logo-96.png">
+  <link rel="stylesheet" href="/assets/css/variables.css">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "PES vs DST vs JEF: Embroidery File Formats Explained",
+        "description": "Compare PES, DST, JEF, EXP and VP3 embroidery file formats by machine brand, thread color metadata and stitch limits, plus how to convert safely.",
+        "image": [
+          "https://appmavenstudio.com/assets/images/blog/pes-vs-dst-vs-jef-embroidery-file-formats.webp"
+        ],
+        "datePublished": "2026-12-31T12:45:00+07:00",
+        "dateModified": "2026-12-31T12:45:00+07:00",
+        "inLanguage": "en",
+        "articleSection": "Machine Embroidery",
+        "keywords": "embroidery file formats, DST file, PES file, JEF file, PES vs DST, embroidery file converter, EXP file, VP3 file",
+        "author": {
+          "@type": "Organization",
+          "name": "AppMaven Team",
+          "url": "https://appmavenstudio.com/about/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "AppMaven Studio",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://appmavenstudio.com/assets/images/logo/appmaven_logo.png"
+          }
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://appmavenstudio.com/blog/pes-vs-dst-vs-jef-embroidery-file-formats/"
+        },
+        "about": {
+          "@type": "SoftwareApplication",
+          "name": "Hoopwise: Embroidery Viewer",
+          "operatingSystem": "iOS, iPadOS, Android",
+          "applicationCategory": "DesignApplication",
+          "url": "https://appmavenstudio.com/apps/hoopwise/",
+          "sameAs": [
+            "https://apps.apple.com/us/app/hoopwise-embroidery-viewer/id6836637997",
+            "https://play.google.com/store/apps/details?id=com.appmaven.hoopwise"
+          ]
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://appmavenstudio.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://appmavenstudio.com/blog/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "PES vs DST vs JEF: Embroidery File Formats",
+            "item": "https://appmavenstudio.com/blog/pes-vs-dst-vs-jef-embroidery-file-formats/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    .skip-link { position: absolute; left: -9999px; top: 0; z-index: 2000; padding: var(--space-3) var(--space-4); background: var(--color-accent); color: #fff; }
+    .skip-link:focus { left: 0; }
+    #main-content { padding-top: calc(var(--header-height) + var(--space-6)); padding-bottom: var(--space-12); }
+    .article-content [id] { scroll-margin-top: 104px; }
+    .article-container { max-width: 860px; margin: 0 auto; }
+    .article-header { margin-bottom: var(--space-8); }
+    .article-header h1 { font-size: clamp(2rem, 5vw, 2.75rem); line-height: 1.2; color: var(--color-text-primary); margin: var(--space-5) 0; }
+    .article-description { font-size: 1.125rem; color: var(--color-text-secondary); line-height: 1.8; }
+    .article-meta { display: flex; flex-wrap: wrap; gap: var(--space-4); padding-bottom: var(--space-6); margin-top: var(--space-5); border-bottom: 1px solid var(--glass-border); color: var(--color-text-secondary); font-size: 0.95rem; }
+    .article-cover { margin: 0 0 var(--space-8); }
+    .article-cover img { display: block; width: 100%; height: auto; border-radius: var(--radius-xl); border: 1px solid var(--glass-border); }
+    .article-content { font-size: 1.05rem; line-height: 1.8; color: var(--color-text-secondary); }
+    .article-content h2 { font-size: 1.875rem; line-height: 1.3; margin: 48px 0 20px; color: var(--color-text-primary); }
+    .article-content h3 { font-size: 1.5rem; line-height: 1.35; margin: 32px 0 16px; color: var(--color-text-primary); }
+    .article-content p, .article-content ol, .article-content ul { margin-bottom: var(--space-5); }
+    .article-content ol, .article-content ul { padding-left: var(--space-6); }
+    .article-content li + li { margin-top: var(--space-2); }
+    .article-content strong { color: var(--color-text-primary); }
+    .article-content code { font-family: var(--font-mono); font-size: 0.92em; background: rgba(255, 255, 255, 0.08); color: var(--color-text-primary); padding: 2px 6px; border-radius: 6px; }
+    .article-container a { color: var(--color-blue-300); text-underline-offset: 3px; }
+    .article-container a:hover { color: var(--color-blue-400); }
+    .article-container a:focus-visible { outline: 2px solid var(--color-blue-300); outline-offset: 4px; }
+    .breadcrumb ol { display: flex; flex-wrap: wrap; gap: var(--space-2); list-style: none; padding: 0; margin-bottom: var(--space-6); color: var(--color-text-secondary); font-size: 0.95rem; }
+    .breadcrumb li + li::before { content: "/"; margin-right: var(--space-2); color: var(--color-text-tertiary); }
+    .summary-box { background: var(--glass-bg); border: 1px solid var(--glass-border); border-left: 3px solid var(--color-blue-300); padding: var(--space-5) var(--space-6); border-radius: var(--radius-xl); margin-bottom: var(--space-8); }
+    .summary-box h2 { font-size: 1.1rem; margin: 0 0 var(--space-3); color: var(--color-text-primary); }
+    .summary-box ul { margin: 0; padding-left: var(--space-5); }
+    .toc-box { background: var(--glass-bg); border: 1px solid var(--glass-border); border-radius: var(--radius-xl); padding: var(--space-5) var(--space-6); margin-bottom: var(--space-8); }
+    .toc-box h2 { font-size: 1rem; text-transform: uppercase; letter-spacing: 0.06em; margin: 0 0 var(--space-3); color: var(--color-text-primary); }
+    .toc-box ol { margin: 0; padding-left: var(--space-5); columns: 2; column-gap: var(--space-8); }
+    .toc-box li { break-inside: avoid; }
+    .table-wrap { overflow-x: auto; margin: var(--space-6) 0; border: 1px solid var(--glass-border); border-radius: var(--radius-xl); background: rgba(17, 24, 39, 0.55); }
+    .format-table { width: 100%; border-collapse: collapse; min-width: 620px; font-size: 0.95rem; }
+    .format-table th, .format-table td { text-align: left; padding: var(--space-3) var(--space-4); border-bottom: 1px solid var(--glass-border); vertical-align: top; }
+    .format-table th { color: var(--color-text-primary); font-weight: 600; background: rgba(255, 255, 255, 0.04); }
+    .format-table tr:last-child td { border-bottom: none; }
+    .callout-note { background: var(--glass-bg); border-left: 3px solid var(--color-blue-300); padding: var(--space-4) var(--space-5); border-radius: var(--radius-xl); margin: var(--space-6) 0; }
+    .callout-note p:last-child { margin-bottom: 0; }
+    .cta-panel { background: var(--glass-bg); border: 1px solid var(--glass-border); border-radius: var(--radius-xl); padding: var(--space-6); margin: var(--space-8) 0; }
+    .cta-panel h3 { margin-top: 0; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-4); }
+    .cta-actions .btn { text-decoration: none; }
+    @media (max-width: 768px) {
+      .toc-box ol { columns: 1; }
+      .summary-box, .toc-box, .cta-panel { padding: var(--space-4); }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <!-- site:header -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="navbar-container">
+      <a href="/" class="navbar-logo" aria-label="AppMaven Studio Home">
+        <img src="/assets/images/logo/appmaven_logo-96.webp" alt="AppMaven Studio logo" width="32" height="32"
+          style="height: 32px; width: 32px; border-radius: 8px;">
+        <span>AppMaven Studio</span>
+      </a>
+
+      <button class="navbar-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="navbar-menu" role="menubar">
+        <li role="none"><a href="/" role="menuitem">Home</a></li>
+        <li role="none"><a href="/apps/" role="menuitem">Apps</a></li>
+        <li role="none"><a href="/blog/" role="menuitem" class="active">Blog</a></li>
+        <li role="none"><a href="/about/" role="menuitem">About</a></li>
+        <li role="none"><a href="/support/" role="menuitem">Support</a></li>
+      </ul>
+    </div>
+  </nav>
+  <!-- /site:header -->
+  <div class="cosmic-background"></div>
+
+  <main id="main-content" class="container">
+    <article class="article-container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li aria-current="page">PES vs DST vs JEF</li>
+        </ol>
+      </nav>
+
+      <header class="article-header">
+        <span class="badge badge-tools">Machine Embroidery</span>
+        <h1>PES vs DST vs JEF: Embroidery File Formats Explained</h1>
+        <p class="article-description">Unzipped a purchased embroidery pack and found eight different file extensions? Here is which format matches your machine, why DST drops thread colors, and how to check a file before you stitch.</p>
+        <div class="article-meta">
+          <span>AppMaven Team</span>
+          <span>Machine Embroidery</span>
+          <time datetime="2026-12-31">Dec 31, 2026</time>
+          <span>7 min read</span>
+        </div>
+      </header>
+
+      <figure class="article-cover">
+        <img src="/assets/images/blog/pes-vs-dst-vs-jef-embroidery-file-formats.webp" width="1280" height="720" alt="Wooden embroidery hoop holding navy fabric stitched with a blue and gold geometric flower beside dashed digital stitch-path guides">
+      </figure>
+
+      <div class="article-content">
+        <section class="summary-box" aria-label="Quick answer">
+          <h2>Quick answer: which embroidery file should you pick?</h2>
+          <ul>
+            <li><strong>Brother or Baby Lock:</strong> pick <code>PES</code> (or <code>PEC</code> for older/compact compatibility). Both keep thread colors.</li>
+            <li><strong>Tajima and most commercial multi-needle machines:</strong> pick <code>DST</code>. It stores exact needle movements and color-change stops, but <strong>no thread colors</strong>.</li>
+            <li><strong>Janome or Elna:</strong> pick <code>JEF</code> (legacy models may use <code>SEW</code>). Stores thread colors and hoop details.</li>
+            <li><strong>Melco or Bernina:</strong> pick <code>EXP</code> (note that standalone <code>EXP</code> does not store thread colors unless paired with an info file such as <code>INF</code>).</li>
+            <li><strong>Husqvarna Viking or Pfaff:</strong> pick <code>VP3</code> (older machines may use <code>HUS</code> or <code>PCS</code>). Stores rich thread metadata and color blocks.</li>
+          </ul>
+        </section>
+
+        <nav class="toc-box" aria-label="Table of contents">
+          <h2>In this guide</h2>
+          <ol>
+            <li><a href="#comparison">Side-by-side format comparison</a></li>
+            <li><a href="#pes-vs-dst">PES vs DST: the core difference</a></li>
+            <li><a href="#why-colors-vanish">Why thread colors disappear in DST &amp; EXP</a></li>
+            <li><a href="#working-vs-machine">Working files vs machine stitch files</a></li>
+            <li><a href="#convert-safely">Converting formats without ruining a design</a></li>
+            <li><a href="#zip-checklist">5-step checklist before stitching</a></li>
+            <li><a href="#faq">Common questions</a></li>
+            <li><a href="#sources">Sources</a></li>
+          </ol>
+        </nav>
+
+        <p>Every machine embroidery file is a set of movement instructions for the needle and hoop: where to drop a stitch, when to jump, when to trim, and when to stop for the next thread cone. Because different manufacturers invented their own binary layouts decades ago, a Brother machine cannot read a Janome file directly, and commercial machines prefer a bare-bones industrial format instead of a home format.</p>
+
+        <h2 id="comparison">Side-by-side comparison of common embroidery file formats</h2>
+        <p>The table below compares the major stitch formats supported by open embroidery tooling (such as <strong>pyembroidery</strong> and <strong>Ink/Stitch</strong>) and listed by Hoopwise for mobile preview and conversion. Always confirm final compatibility in your machine's own manual, because individual models can restrict stitch counts, versions, or hoop dimensions.</p>
+
+        <div class="table-wrap">
+          <table class="format-table">
+            <thead>
+              <tr>
+                <th>Format</th>
+                <th>Typical machine brands</th>
+                <th>Stores thread colors?</th>
+                <th>Best use</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>PES</strong></td>
+                <td>Brother, Baby Lock</td>
+                <td>Yes (embedded color list)</td>
+                <td>Everyday home and prosumer Brother/Baby Lock machines</td>
+              </tr>
+              <tr>
+                <td><strong>DST</strong></td>
+                <td>Tajima and most commercial machines</td>
+                <td>No (stops only)</td>
+                <td>Commercial multi-needle runs and universal design sharing</td>
+              </tr>
+              <tr>
+                <td><strong>JEF</strong></td>
+                <td>Janome, Elna</td>
+                <td>Yes (indexed palette)</td>
+                <td>Janome Memory Craft and Elna home embroidery machines</td>
+              </tr>
+              <tr>
+                <td><strong>EXP</strong></td>
+                <td>Melco, Bernina</td>
+                <td>No (stops only; often paired with <code>INF</code>)</td>
+                <td>Melco commercial systems and Bernina USB workflows</td>
+              </tr>
+              <tr>
+                <td><strong>VP3</strong></td>
+                <td>Husqvarna Viking, Pfaff</td>
+                <td>Yes (brand, code, and block data)</td>
+                <td>Modern Husqvarna Viking and Pfaff machines</td>
+              </tr>
+              <tr>
+                <td><strong>PEC</strong></td>
+                <td>Brother, Baby Lock</td>
+                <td>Yes (basic Brother palette)</td>
+                <td>Compact stitch block format embedded inside PES files</td>
+              </tr>
+              <tr>
+                <td><strong>XXX</strong></td>
+                <td>Singer</td>
+                <td>Yes (color list)</td>
+                <td>Singer embroidery machines</td>
+              </tr>
+              <tr>
+                <td><strong>U01</strong></td>
+                <td>Barudan</td>
+                <td>No (stops only)</td>
+                <td>Barudan industrial machines</td>
+              </tr>
+              <tr>
+                <td><strong>HUS / PCS / SEW</strong></td>
+                <td>Older Husqvarna (HUS), Pfaff (PCS), Janome/Elna (SEW)</td>
+                <td>Yes (legacy palettes)</td>
+                <td>Opening archive designs made for older home machines</td>
+              </tr>
+              <tr>
+                <td><strong>10o</strong></td>
+                <td>Toyota</td>
+                <td>No (stops only)</td>
+                <td>Toyota commercial embroidery machines</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="pes-vs-dst">PES vs DST: what is actually different inside the file?</h2>
+        <p><strong>PES</strong> and <strong>DST</strong> are the two extensions you will run into most often when buying designs online. Both record the sequence of needle drops, jumps, trims, and stops needed to stitch a pattern, yet they solve different problems:</p>
+        <ul>
+          <li><strong>DST (Data Stitch Tajima)</strong> is a compact industrial coordinate format. It uses a 512-byte text header followed by 3-byte binary stitch commands. It records <em>where</em> to move and <em>when</em> to stop for a thread change, making it very reliable across commercial machines—even ones made by brands other than Tajima.</li>
+          <li><strong>PES</strong> is Brother's home-friendly container format. It wraps the raw stitch instructions (a <code>PEC</code> block) alongside machine-friendly metadata and an embedded color sequence so your screen previews approximate the intended threads right away.</li>
+        </ul>
+        <p>If your design pack includes both and you stitch on a Brother or Baby Lock, choose <strong>PES</strong> so you keep the color preview. If you stitch on a commercial machine or need a single neutral exchange file to open in almost any software, choose <strong>DST</strong> and keep the designer's PDF color sheet beside you.</p>
+
+        <h2 id="why-colors-vanish">Why do thread colors disappear in DST, EXP, U01, and 10o?</h2>
+        <p>Seeing neon green or random placeholder colors when you open a <code>DST</code> or <code>EXP</code> file does <strong>not</strong> mean the file is broken. Those industrial formats simply were not designed to carry RGB colors or thread brand codes. They only write a <strong>color-change stop</strong> marker in the stitch stream so the machine knows to pause or switch needles.</p>
+        <p>Some software workflows pair <code>EXP</code> or <code>DST</code> with a sidecar color file such as <code>INF</code>, <code>EDR</code>, or <code>COL</code>, or supply a printable PDF thread chart. When a viewer opens the stitch file alone, it assigns placeholder colors to each block so you can tell stops apart visually, and lets you swap each block back to your real thread brand (such as Isacord, Sulky, Robison-Anton, Brother, or Janome) before printing a worksheet.</p>
+
+        <div class="callout-note">
+          <p><strong>Practical tip:</strong> Screen colors are always an approximation under display lighting. Match thread spools by brand name and catalog number on your printed worksheet and physical thread chart—not by screen shade alone.</p>
+        </div>
+
+        <h2 id="working-vs-machine">Working files vs machine stitch files (and why images are different)</h2>
+        <p>Designers distinguish between three separate file stages. Mixing them up is the #1 reason an embroidery file fails to open:</p>
+        <ol>
+          <li><strong>Images (PNG, JPG, SVG):</strong> Pictures and vector artwork contain pixels or curves—not stitches, density, underlay, or pull compensation. Turning an image into stitches is called <strong>digitizing</strong> and requires dedicated digitizing software or a professional digitizer.</li>
+          <li><strong>Native working files (EMB, ART, JAN):</strong> Editable project files created inside desktop digitizing software. Most home machines and mobile viewers cannot read these directly. Ask the seller for a machine stitch file such as <code>DST</code> or <code>PES</code> instead.</li>
+          <li><strong>Machine stitch files (PES, DST, JEF, EXP, VP3, PEC, XXX, U01):</strong> Final needle-by-needle coordinates ready to preview, verify for hoop fit, convert between machine formats, and copy onto a USB drive.</li>
+        </ol>
+        <p>If your craft project involves counted cross-stitch charts rather than machine embroidery, see <a href="/apps/cross-stitch/">Cross Stitch Pattern Maker Lab</a> for turning photos into counted stitch charts. For yarn-weight labels and row tracking in knitting or crochet, visit our <a href="/blog/how-to-read-yarn-label/">yarn label guide</a> and <a href="/apps/stitchcount/">StitchCount</a>.</p>
+
+        <h2 id="convert-safely">How to convert embroidery files without ruining a design</h2>
+        <p>Converting a stitch file from one machine format to another (for example, <code>PES</code> to <code>JEF</code> or <code>JEF</code> to <code>DST</code>) translates the encoding while keeping every needle point in order. It is <strong>not</strong> the same as resizing or re-digitizing:</p>
+        <ul>
+          <li><strong>Check what metadata is dropped.</strong> Moving from <code>PES</code> or <code>VP3</code> to <code>DST</code> or <code>EXP</code> drops embedded thread colors (keeping only color-change stops). Always save or print the color chart first.</li>
+          <li><strong>Avoid blind auto-resizing.</strong> Stretching or shrinking a stitch file by more than a small percentage without recalculating stitch density can cause thread breaks, puckering, or gaps. Check the physical dimensions in mm and inches against your hoop before exporting.</li>
+          <li><strong>Do a scrap test stitch.</strong> Every format round-trip can slightly alter trim or jump commands across machine brands. Test on scrap fabric with matching stabilizer before embroidering a finished garment.</li>
+        </ul>
+
+        <h2 id="zip-checklist">5-step checklist when you open a downloaded embroidery ZIP</h2>
+        <ol>
+          <li><strong>Pick the file matching your machine brand</strong> from the table above (avoid working files like <code>EMB</code> or <code>ART</code>).</li>
+          <li><strong>Check stitch count and physical size</strong> in millimeters and inches, then verify it fits your hoop—including whether rotating 90° makes it fit.</li>
+          <li><strong>Step through the stitch order</strong> in a stitch simulator to catch unwanted jumps, hidden underlay problems, or unexpected color changes.</li>
+          <li><strong>Map every color block to your real thread brand</strong> and print a color worksheet (ideally with a 1:1 size template to position it on fabric).</li>
+          <li><strong>Copy the exported file to a USB drive</strong> (on phones or tablets, use a USB-C or Lightning adapter if needed) and verify it in your machine manual.</li>
+        </ol>
+
+        <section class="cta-panel">
+          <h3>Preview, match colors, and convert on your phone or tablet</h3>
+          <p><a href="/apps/hoopwise/">Hoopwise: Embroidery Viewer</a> opens 12 machine embroidery formats (PES, DST, JEF, EXP, VP3, HUS, PCS, SEW, XXX, PEC, U01, and 10o) right on your device with no account or file uploads. Watch the stitch simulator, match threads across major brands, check hoop fit, print a PDF color worksheet with optional 1:1 template, and convert to PES, DST, EXP, JEF, VP3, PEC, XXX, or U01 while seeing beforehand what metadata a target format cannot keep.</p>
+          <p>Viewing, simulating, and changing colors are free. You get 3 free exports, optional short ads for extra exports (up to 3 per day), or a one-time Pro purchase for unlimited exports and no ads. Note that Hoopwise does not digitize photos or send files to machines over Wi-Fi.</p>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="/apps/hoopwise/">Explore Hoopwise</a>
+            <a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.appmaven.hoopwise" target="_blank" rel="noopener noreferrer">Google Play</a>
+            <a class="btn btn-outline" href="https://apps.apple.com/us/app/hoopwise-embroidery-viewer/id6836637997" target="_blank" rel="noopener noreferrer">App Store</a>
+          </div>
+        </section>
+
+        <h2 id="faq">Common questions</h2>
+
+        <h3>Is DST better quality than PES?</h3>
+        <p>No—both store the same underlying needle coordinates if exported from the same digitized master file. The practical difference is convenience: <code>PES</code> keeps thread color information for Brother and Baby Lock screens, while <code>DST</code> drops thread colors and focuses purely on stitch coordinates and stop commands for commercial machines.</p>
+
+        <h3>Why does a DST file look huge or show wrong colors when I open it?</h3>
+        <p>DST does not embed thread colors, so viewers display placeholder colors for each stop sequence. Assign your real thread colors using the designer's color sheet before stitching. If a design looks too large for your hoop, check its width and height in millimeters or inches—many ZIP packs include separate files sized for 4×4, 5×7, or larger hoops.</p>
+
+        <h3>Can an embroidery file converter turn a JPG or PNG into PES?</h3>
+        <p>No. A format converter translates one existing stitch file into another stitch file. Converting a raster image (JPG, PNG) into stitches requires digitizing software (or manual digitizing) to build stitch angles, fills, underlay, and compensation rules.</p>
+
+        <h3>Which format should I request if a designer only sends EMB or ART?</h3>
+        <p>Ask for <code>DST</code> (universal stitch coordinates across commercial and home converters) or <code>PES</code> (if you want embedded colors for conversion into Brother, Janome, or Husqvarna formats), along with the design's PDF color order chart.</p>
+
+        <h2 id="sources">Sources</h2>
+        <ol>
+          <li><a href="https://inkstitch.org/docs/file-formats/" target="_blank" rel="noopener noreferrer">Ink/Stitch Documentation: Supported Embroidery File Formats</a> — read/write classification across stitch formats (DST, EXP, JEF, PEC, PES, U01, VP3, XXX) and auxiliary color files (COL, EDR, INF).</li>
+          <li><a href="https://github.com/EmbroidePy/pyembroidery" target="_blank" rel="noopener noreferrer">EmbroidePy / pyembroidery (GitHub)</a> — open-source specification and command model for PES, DST, EXP, JEF, VP3, and U01 stitch encoding.</li>
+          <li><a href="https://appmavenstudio.com/apps/hoopwise/">Hoopwise: Embroidery Viewer product page</a> — supported read/export formats, on-device privacy, hoop checks, and PDF worksheet features.</li>
+        </ol>
+      </div>
+    </article>
+  </main>
+
+  <!-- site:footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-column">
+          <div style="display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-4);">
+            <img src="/assets/images/logo/appmaven_logo-96.webp" alt="AppMaven Studio logo" width="32" height="32"
+              style="height: 32px; width: 32px; border-radius: 8px;">
+            <span style="font-size: var(--text-xl); font-weight: var(--font-bold);">AppMaven Studio</span>
+          </div>
+          <p style="color: var(--color-text-secondary); margin-bottom: var(--space-4); line-height: 1.6;">
+            Focused mobile apps and casual games by an independent developer in Vietnam, each built around one clear job.
+          </p>
+        </div>
+        <div class="footer-column">
+          <h2>Quick Links</h2>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/apps/">Apps</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/support/">Support</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="/terms-of-service.html">Terms of Service</a></li>
+            <li><a href="/data-deletion/">Data Deletion</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="mailto:support@appmavenstudio.com">support@appmavenstudio.com</a></li>
+            <li><a href="mailto:hacong86@gmail.com">hacong86@gmail.com</a></li>
+            <li><a href="tel:+84972865336">+84 972 865 336</a></li>
+            <li><a href="https://github.com/hacong86" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 AppMaven Studio. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <!-- /site:footer -->
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>
