@@ -16,7 +16,7 @@ Last updated: 2026-12-31
 - [Sitemap](https://appmavenstudio.com/sitemap.xml): Full XML sitemap of public pages.
 
 ## Mobile Games (English)
-- [Cat Eats World](https://appmavenstudio.com/apps/cat-eats-world/) [Coming soon]: Cat Eats World is a cat eating game for Android. Start as a 12 cm kitten, eat the street and the city, outgrow what hunts you and swallow the Moon.
+- [Cat Eats World](https://appmavenstudio.com/apps/cat-eats-world/) [Coming soon]: Cat Eats World is a cat eating game for Android, iPhone and iPad. Start as a 12 cm kitten, eat the street and the city, outgrow what hunts you and swallow the Moon.
 - [Dino Drop Master: Egg Merge](https://appmavenstudio.com/apps/dino-drop-master/) [Android]: Drop dinosaur eggs, match three of a kind to hatch a baby dino, then grow it into an adult. A calm physics egg merge puzzle with eight species for Android. (Google Play: https://play.google.com/store/apps/details?id=com.appmaven.dinodropmaster)
 - [Dino Jump: Volcano Escape](https://appmavenstudio.com/apps/dino-jump/) [Android & iOS]: One-tap dino runner for Android, iPhone and iPad. Jump lava pits, dodge pterosaurs, hatch new dinos and outrun the erupting volcano. (Google Play: https://play.google.com/store/apps/details?id=com.appmaven.dinojump; App Store: https://apps.apple.com/us/app/dino-jump-volcano-escape/id6851781208)
 - [Goldcursed](https://appmavenstudio.com/apps/goldcursed/) [iOS & iPadOS]: Everything you touch turns to gold, even your apprentices. An incremental alchemy game for iPhone, iPad and Android with three rules, short runs and a hungry curse. (App Store: https://apps.apple.com/us/app/goldcursed-incremental-idle/id6851894667)
