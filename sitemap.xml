@@ -246,6 +246,27 @@
   </url>
 
   <url>
+    <loc>https://appmavenstudio.com/apps/shelf-sort-antique-shop/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://appmavenstudio.com/apps/shelf-sort-antique-shop/privacy-policy.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://appmavenstudio.com/apps/shelf-sort-antique-shop/terms-of-service.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
     <loc>https://appmavenstudio.com/apps/rune-bounce/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>

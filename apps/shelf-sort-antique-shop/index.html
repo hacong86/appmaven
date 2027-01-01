@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('consent', 'default', { ad_storage: 'denied', analytics_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', region: ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'GB', 'CH'] });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZBQGFRBN6K"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-ZBQGFRBN6K');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Shelf Sort: Antique Shop | Cozy Sorting Puzzle Game</title>
+  <meta name="description" content="Shelf Sort: Antique Shop is a cozy sorting story for Android: match three, clean old relics and solve a harbor mystery. Coming soon to Google Play.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://appmavenstudio.com/apps/shelf-sort-antique-shop/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://appmavenstudio.com/apps/shelf-sort-antique-shop/">
+  <meta property="og:title" content="Shelf Sort: Antique Shop | Cozy Sorting Puzzle Game">
+  <meta property="og:description" content="Shelf Sort: Antique Shop is a cozy sorting story for Android: match three, clean old relics and solve a harbor mystery. Coming soon to Google Play.">
+  <meta property="og:image" content="https://appmavenstudio.com/assets/images/apps/shelf-sort-antique-shop/icon.webp">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Shelf Sort: Antique Shop | Cozy Sorting Puzzle Game">
+  <meta name="twitter:description" content="Shelf Sort: Antique Shop is a cozy sorting story for Android: match three, clean old relics and solve a harbor mystery. Coming soon to Google Play.">
+  <meta name="twitter:image" content="https://appmavenstudio.com/assets/images/apps/shelf-sort-antique-shop/icon.webp">
+
+  <link rel="icon" type="image/png" href="/assets/images/logo/appmaven_logo-96.png">
+  <link rel="stylesheet" href="/assets/css/variables.css">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+
+  <style>
+    .skip-link { position: absolute; left: -9999px; top: 0; z-index: 2000; padding: var(--space-3) var(--space-4); background: var(--color-accent); color: #fff; border-radius: 0 0 var(--radius-md) 0; }
+    .skip-link:focus { left: 0; }
+    .bento-container { max-width: 1200px; margin: 0 auto; padding: var(--space-8) var(--space-4); display: grid; grid-template-columns: repeat(12, 1fr); gap: var(--space-6); }
+    .bento-card { grid-column: span 12; min-width: 0; padding: var(--space-8); overflow: hidden; background: rgba(17, 24, 39, 0.7); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--glass-border); border-radius: var(--radius-xl); box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3); }
+    .bento-card h1 { margin-bottom: var(--space-2); color: var(--color-text-primary); font-size: clamp(2rem, 4vw, 2.5rem); line-height: 1.2; }
+    .bento-card h2 { margin-bottom: var(--space-4); padding-bottom: var(--space-2); color: var(--color-text-primary); font-size: 1.5rem; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+    .bento-card h3 { margin-bottom: var(--space-2); color: var(--color-text-primary); font-size: 1.0625rem; }
+    .bento-card p { color: var(--color-text-secondary); line-height: 1.7; }
+    .bento-card p + p { margin-top: var(--space-4); }
+    .area-header { display: flex; align-items: center; gap: var(--space-8); }
+    .area-header .lead { max-width: 600px; font-size: 1.25rem; }
+    .area-header .state { margin-top: var(--space-5); }
+    .app-icon-large { width: 120px; height: 120px; border-radius: var(--radius-xl); flex-shrink: 0; }
+    .bento-card .overview-sub { margin-top: var(--space-6); }
+    .area-safety { display: flex; flex-direction: column; justify-content: center; }
+    .safety-link { display: flex; align-items: center; min-height: 44px; color: var(--color-blue-300); }
+    .safety-link:hover { color: var(--color-blue-400); }
+    .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: var(--space-6); }
+    .faq-summary { display: flex; justify-content: space-between; align-items: center; min-height: 48px; margin-bottom: var(--space-3); padding: var(--space-3) var(--space-4); background: rgba(255, 255, 255, 0.03); border-radius: var(--radius-md); color: var(--color-text-primary); font-weight: 500; cursor: pointer; }
+    .faq-summary:hover, details[open] .faq-summary { background: rgba(255, 255, 255, 0.08); }
+    .faq-text { padding: 0 var(--space-4) var(--space-4); color: var(--color-text-secondary); line-height: 1.7; }
+    @media (min-width: 992px) {
+      .area-header { grid-column: span 9; } .area-safety { grid-column: span 3; }
+      .area-overview { grid-column: span 5; } .area-features { grid-column: span 7; }
+    }
+    @media (max-width: 640px) {
+      .bento-container { column-gap: 0; }
+      .bento-card { padding: var(--space-6) var(--space-4); }
+      .area-header { flex-direction: column; align-items: flex-start; gap: var(--space-4); }
+      .area-header > div { width: 100%; min-width: 0; }
+      .app-icon-large { width: 88px; height: 88px; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://appmavenstudio.com/apps/shelf-sort-antique-shop/#webpage",
+   "url": "https://appmavenstudio.com/apps/shelf-sort-antique-shop/",
+   "name": "Shelf Sort: Antique Shop | Cozy Sorting Puzzle Game",
+   "description": "Shelf Sort: Antique Shop is a cozy sorting story for Android: match three, clean old relics and solve a harbor mystery. Coming soon to Google Play.",
+   "inLanguage": "en-US",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "AppMaven Studio",
+    "url": "https://appmavenstudio.com/"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://appmavenstudio.com/apps/shelf-sort-antique-shop/#app",
+   "name": "Shelf Sort: Antique Shop",
+   "applicationCategory": "GameApplication",
+   "operatingSystem": "Android",
+   "genre": "Puzzle",
+   "image": "https://appmavenstudio.com/assets/images/apps/shelf-sort-antique-shop/icon.webp",
+   "subjectOf": [
+    {
+     "@type": "WebPage",
+     "name": "Privacy Policy",
+     "url": "https://appmavenstudio.com/apps/shelf-sort-antique-shop/privacy-policy.html"
+    },
+    {
+     "@type": "WebPage",
+     "name": "Terms of Service",
+     "url": "https://appmavenstudio.com/apps/shelf-sort-antique-shop/terms-of-service.html"
+    }
+   ],
+   "publisher": {
+    "@type": "Organization",
+    "name": "AppMaven Studio",
+    "url": "https://appmavenstudio.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://appmavenstudio.com/apps/shelf-sort-antique-shop/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "When can I play it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The game is not on Google Play yet. The download link will be on this page once it is out."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is it free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The game is free to play and contains ads. A rewarded video for an extra spare spot is your choice, and interstitial ads may appear between warehouses."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What can I buy?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Two one-time purchases. Palace Cinema adds six cinema warehouses with their own mystery and two more photo puzzles. Decade Set adds six keepsakes with their own display stand. Either purchase removes interstitial ads, optional rewarded videos stay available, and purchases can be restored."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a timer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. There is no timer and no move limit, and you can undo a move or ask for a hint."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which language is it in?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The game is in English."
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- site:header -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="navbar-container">
+      <a href="/" class="navbar-logo" aria-label="AppMaven Studio Home">
+        <img src="/assets/images/logo/appmaven_logo-96.webp" alt="AppMaven Studio logo" width="32" height="32"
+          style="height: 32px; width: 32px; border-radius: 8px;">
+        <span>AppMaven Studio</span>
+      </a>
+
+      <button class="navbar-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="navbar-menu" role="menubar">
+        <li role="none"><a href="/" role="menuitem">Home</a></li>
+        <li role="none"><a href="/apps/" role="menuitem" class="active">Apps</a></li>
+        <li role="none"><a href="/blog/" role="menuitem">Blog</a></li>
+        <li role="none"><a href="/about/" role="menuitem">About</a></li>
+        <li role="none"><a href="/support/" role="menuitem">Support</a></li>
+      </ul>
+    </div>
+  </nav>
+  <!-- /site:header -->
+
+  <div class="cosmic-background"></div>
+
+  <main id="main-content" style="padding-top: calc(var(--header-height) + var(--space-4)); padding-bottom: var(--space-12);">
+    <div class="bento-container">
+
+      <section class="bento-card area-header">
+        <img src="/assets/images/apps/shelf-sort-antique-shop/icon.webp" alt="Shelf Sort: Antique Shop icon: three teal vases with flower labels on a wooden shelf" width="512" height="512" class="app-icon-large">
+        <div>
+          <h1>Shelf Sort: Antique Shop</h1>
+          <p class="lead">A cozy sorting story: match three, clean old relics and solve a harbor mystery.</p>
+          <p class="state">A puzzle game for Android phones and tablets. Coming soon to Google Play.</p>
+        </div>
+      </section>
+
+      <section class="bento-card area-safety">
+        <h2>Privacy and help</h2>
+        <a href="/apps/shelf-sort-antique-shop/privacy-policy.html" class="safety-link">Privacy Policy</a>
+        <a href="/apps/shelf-sort-antique-shop/terms-of-service.html" class="safety-link">Terms of Service</a>
+        <a href="/apps/shelf-sort-antique-shop/privacy-policy.html#data-retention-and-deletion" class="safety-link">Deleting your data</a>
+        <a href="/support/" class="safety-link">Support</a>
+      </section>
+
+      <section class="bento-card area-overview">
+        <h2>A camera in the next warehouse</h2>
+        <p>Mara writes to your little consignment shop at the end of the harbor pier: "Could you check the bottom? Dad always marked his cameras."</p>
+        <p>Somewhere in the next warehouse is his camera, and on its last roll of film is a picture the whole town remembers wrong.</p>
+        <p>This is a shelf sorting puzzle about patience and order. There is no timer and no move limit, and you can undo a move or ask for a hint.</p>
+        <h3 class="overview-sub">Make the shop yours</h3>
+        <p>Buy lamps, display cases and signs with the coins you earn.</p>
+        <h3 class="overview-sub">Play at your pace</h3>
+        <p>Soft 3D objects seen from a calm, almost flat view. You can make the text larger, reduce motion, and switch music and sound separately.</p>
+      </section>
+
+      <section class="bento-card area-features">
+        <h2>Inside the antique shop</h2>
+        <div class="feature-grid">
+          <div>
+            <h3>Sort the shelves</h3>
+            <p>Drag an item to another compartment and put three matching items together to pack them away. Clear the front row to reveal what is waiting behind it. One spare spot gives you room to plan.</p>
+          </div>
+          <div>
+            <h3>Flip, clean and grade</h3>
+            <p>Each warehouse holds one special relic. Turn it over on the workbench, wipe away the dust, compare the maker's stamp with your card and count the feet. Is it Original, Restored or Common? A wrong guess costs nothing, and the shop shows you why.</p>
+          </div>
+          <div>
+            <h3>Sell it or keep it</h3>
+            <p>The Ferry Caf&eacute;, the Pier Library and the Regional Archive each make an offer. You can also keep the piece in your window. Show three pieces of a set side by side to unlock a painted backdrop.</p>
+          </div>
+          <div>
+            <h3>A story told by objects</h3>
+            <p>24 warehouses in the main story, a photo album that keeps every stamp and consignor's note, photo puzzles on the light table, and a final scene in the shop window with a photograph for you to name.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="bento-card area-faq">
+        <h2>Questions</h2>
+        <details>
+          <summary class="faq-summary">When can I play it?</summary>
+          <div class="faq-text">The game is not on Google Play yet. The download link will be on this page once it is out.</div>
+        </details>
+        <details>
+          <summary class="faq-summary">Is it free?</summary>
+          <div class="faq-text">The game is free to play and contains ads. A rewarded video for an extra spare spot is your choice, and interstitial ads may appear between warehouses.</div>
+        </details>
+        <details>
+          <summary class="faq-summary">What can I buy?</summary>
+          <div class="faq-text">Two one-time purchases. Palace Cinema adds six cinema warehouses with their own mystery and two more photo puzzles. Decade Set adds six keepsakes with their own display stand. Either purchase removes interstitial ads, optional rewarded videos stay available, and purchases can be restored.</div>
+        </details>
+        <details>
+          <summary class="faq-summary">Is there a timer?</summary>
+          <div class="faq-text">No. There is no timer and no move limit, and you can undo a move or ask for a hint.</div>
+        </details>
+        <details>
+          <summary class="faq-summary">Which language is it in?</summary>
+          <div class="faq-text">The game is in English.</div>
+        </details>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- site:footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-column">
+          <div style="display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-4);">
+            <img src="/assets/images/logo/appmaven_logo-96.webp" alt="AppMaven Studio logo" width="32" height="32"
+              style="height: 32px; width: 32px; border-radius: 8px;">
+            <span style="font-size: var(--text-xl); font-weight: var(--font-bold);">AppMaven Studio</span>
+          </div>
+          <p style="color: var(--color-text-secondary); margin-bottom: var(--space-4); line-height: 1.6;">
+            Focused mobile apps and casual games by an independent developer in Vietnam, each built around one clear job.
+          </p>
+        </div>
+        <div class="footer-column">
+          <h2>Quick Links</h2>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/apps/">Apps</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/support/">Support</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="/terms-of-service.html">Terms of Service</a></li>
+            <li><a href="/data-deletion/">Data Deletion</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="mailto:support@appmavenstudio.com">support@appmavenstudio.com</a></li>
+            <li><a href="mailto:hacong86@gmail.com">hacong86@gmail.com</a></li>
+            <li><a href="tel:+84972865336">+84 972 865 336</a></li>
+            <li><a href="https://github.com/hacong86" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 AppMaven Studio. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <!-- /site:footer -->
+
+  <script src="/assets/js/main.js"></script>
+</body>
+
+</html>
